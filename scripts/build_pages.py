@@ -57,7 +57,7 @@ def coming_block():
     month = date(y, m, 1)
     out = date.fromisoformat(a["date"]) if a["date"] else date(y + m // 12, m % 12 + 1, 1)
     gone = lambda d: date.fromordinal(d.toordinal() + 60)
-    names = " and ".join(e(n) for n in s["names"])
+    names = " and ".join(e(n) for n in s["names"]) + (" and one more single" if len(s["names"]) == 1 else "")
     album = e(a["name"]) or "The album"
     when = long_date(out) if a["date"] else month.strftime("%B")
     windows = "".join(f"<i>{n + 1}</i>" for n in range(a["songs"]))
@@ -105,7 +105,7 @@ def plugin_media(k):
         return f'<video data-play src="{clip}"{poster} muted loop playsinline preload="none" aria-label="The {name} window, running"></video>'
     if pic:
         return f'<img src="{pic}" alt="The {name} window" loading="lazy">'
-    return f'<div class="soon soon-{k}"><i></i><span>New look coming</span></div>'
+    return f'<div class="soon soon-{k}"><i></i><span>Coming soon</span></div>'
 
 
 def singles(old):

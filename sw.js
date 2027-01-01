@@ -1,5 +1,5 @@
 /* Tzeke000 Studios — minimal offline-first service worker */
-const VERSION = "tzeke-v3";
+const VERSION = "tzeke-v4";
 const PRECACHE = [
   "/",
   "/index.html",
