@@ -64,7 +64,8 @@ def coming_block():
     listen = f'<a class="btn" href="{SPOTIFY}" {OUT}>Play on Spotify</a>'
     return {
         "coming": f'''<section class="next wrap" id="next" data-until="{gone(out)}">
-    <h2>Coming next</h2>
+    <h2 data-until="{out}">Coming next</h2>
+    <h2 data-from="{out}" hidden>Just out</h2>
     <div class="next-grid">
         <div class="next-singles" data-until="{gone(day)}">
             <p class="when" data-until="{day}">{long_date(day)}</p>
@@ -84,6 +85,7 @@ def coming_block():
         </div>
     </div>
 </section>''',
+        "out_day": str(out),
         "coming_line": f'''<span data-until="{day}"><b>{long_date(day)}</b> Two new singles</span>
         <span data-from="{day}" data-until="{out}" hidden><b>{when}</b> {album}, {a["songs"]} songs</span>''',
     }
