@@ -2,76 +2,51 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tzeke000 Studios — Plugins</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Tzeke000: plugins</title>
     <meta name="description" content="Four audio effects for Ableton Live, FL Studio and other VST3 hosts.">
-    <meta name="theme-color" content="#07070d">
-    <link rel="icon" type="image/png" href="Tzeke000icon.png">
+    <meta name="theme-color" content="#080716">
+    <link rel="canonical" href="https://tzeke000.github.io/plugins.html">
+    <link rel="icon" type="image/png" href="icons/icon-192.png">
     <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
     <link rel="manifest" href="manifest.webmanifest">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Tzeke000 Studios">
-    <meta property="og:title" content="Tzeke000 — Plugins">
+    <meta property="og:title" content="Tzeke000: plugins">
     <meta property="og:description" content="Four audio effects for Ableton Live, FL Studio and other VST3 hosts.">
     <meta property="og:url" content="https://tzeke000.github.io/plugins.html">
     <meta property="og:image" content="https://tzeke000.github.io/og-banner.png">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Tzeke000 — Plugins">
-    <meta name="twitter:description" content="Four audio effects for Ableton Live, FL Studio and other VST3 hosts.">
-    <meta name="twitter:image" content="https://tzeke000.github.io/og-banner.png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="styles.css">
-    <style>
-.pl{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:center}.pl+.pl{margin-top:26px}.pl img,.pl-soon{width:100%;border-radius:12px;display:block}.pl-soon{aspect-ratio:4/3;display:grid;place-items:center;color:var(--muted);background:var(--surface)}.pl h3{font-size:1.7rem;margin:0 0 8px}.pl p{margin:0 0 14px;color:#dcdce8}.pl small{color:var(--muted)}.pl .card,.card+.card.pl{margin-top:26px}@media(max-width:760px){.pl{grid-template-columns:1fr}}</style>
 </head>
-<body>
-
-<canvas id="bg-canvas" aria-hidden="true"></canvas>
-
+<body class="p-plugins">
+<a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
-    <a class="brand" href="index.html">
-        <img src="Tzeke000icon.png" alt="Tzeke000 logo" width="34" height="34" decoding="async">
-        Tzeke000
-    </a>
-        <button class="audio-toggle" data-audio-toggle data-audio-src="/audio/site-loop.mp3" type="button" aria-label="Play site music" aria-pressed="false">
-        <svg class="icon-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
-        <svg class="icon-pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>
-    </button>
-    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
-        <span></span><span></span><span></span>
-    </button>
-    <ul class="nav-links" id="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="bio.html">Biography</a></li>
-        <li><a href="music.html">Music</a></li>
-        <li><a href="discography.html">Discography</a></li>
-        <li><a href="visuals.html">Visuals</a></li>
-        <li><a href="plugins.html">Plugins</a></li>
-        <li><a href="social.html">Social</a></li>
-        <li><a href="epk.html">Press</a></li>
-        <li><a href="contact.html">Contact</a></li>
-    </ul>
+    <a class="brand" href="index.html"><img src="img/logo.webp" alt="" width="63" height="132">Tzeke000</a>
+    <nav aria-label="Main"><a href="music.html">Music</a><a href="discography.html">Releases</a><a href="visuals.html">Visuals</a><a href="plugins.html" aria-current=page>Plugins</a><a href="bio.html">About</a><a href="contact.html">Contact</a></nav>
 </header>
-
-<main><section class="section"><div class="section-head"><h2>Plugins by <span class="gradient-text">Tzeke000</span></h2><p>Audio effects for Windows, VST3. They run in Ableton Live, FL Studio and other VST3 hosts.</p></div><article class="card pl"><img src="plugins/chainsaw-0.6.jpg" alt="Chainsaw plugin window" loading="lazy"><div><h3>Chainsaw</h3><p>Sidechain pumping you can see. Draw the shape of each duck as a saw tooth, and trigger it from the beat, MIDI or another track.</p><small>Newest version: <span data-ver="chainsaw"></span></small></div></article><article class="card pl"><div class="pl-soon">New look coming</div><div><h3>Glitchcore</h3><p>Stutters, reverses, tape stops and gates, in time with your project. Paint them along the whole song.</p><small>Newest version: <span data-ver="glitchcore"></span></small></div></article><article class="card pl"><div class="pl-soon">New look coming</div><div><h3>Meltdown</h3><p>Six kinds of distortion, from warm tube to bitcrush. Every mode has its own window.</p><small>Newest version: <span data-ver="meltdown"></span></small></div></article><article class="card pl"><div class="pl-soon">New look coming</div><div><h3>Sweep</h3><p>One knob. Left takes the highs away, right takes the lows, the middle leaves your sound alone.</p><small>Newest version: <span data-ver="sweep"></span></small></div></article>
-<p class="section-head" style="margin-top:34px">Coming soon. VST is a registered trademark of Steinberg Media Technologies GmbH.</p></section></main>
-<script>fetch("/data/plugins.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(j){document.querySelectorAll("[data-ver]").forEach(function(e){e.textContent=(j[e.dataset.ver]||{}).version||"soon"})}).catch(function(){});</script>
+<main id="main">
+<section class="wrap page-top">
+    <h1>Plugins by Tzeke000</h1>
+    <p>Audio effects for Windows, VST3. They run in Ableton Live, FL Studio and other VST3 hosts. Coming soon.</p>
+</section>
+<section class="plugins">
+    <article class="plugin plugin-chainsaw"><div class="plugin-pic"><video data-play src="plugins/chainsaw-0.6.mp4" poster="plugins/chainsaw-0.6.jpg" muted loop playsinline preload="none" aria-label="The Chainsaw window, running"></video></div><div><h2>Chainsaw</h2><p>Sidechain pumping you can see. Draw the shape of each duck as a saw tooth, and trigger it from the beat, MIDI or another track.</p><small>Newest version: <span data-ver="chainsaw">soon</span></small></div></article>
+    <article class="plugin plugin-glitchcore"><div class="plugin-pic"><div class="soon soon-glitchcore"><i></i><span>New look coming</span></div></div><div><h2>Glitchcore</h2><p>Stutters, reverses, tape stops and gates, in time with your project. Paint them along the whole song.</p><small>Newest version: <span data-ver="glitchcore">soon</span></small></div></article>
+    <article class="plugin plugin-meltdown"><div class="plugin-pic"><div class="soon soon-meltdown"><i></i><span>New look coming</span></div></div><div><h2>Meltdown</h2><p>Six kinds of distortion, from warm tube to bitcrush. Every mode has its own window.</p><small>Newest version: <span data-ver="meltdown">soon</span></small></div></article>
+    <article class="plugin plugin-sweep"><div class="plugin-pic"><div class="soon soon-sweep"><i></i><span>New look coming</span></div></div><div><h2>Sweep</h2><p>One knob. Left takes the highs away, right takes the lows, the middle leaves your sound alone.</p><small>Newest version: <span data-ver="sweep">soon</span></small></div></article>
+</section>
+<section class="wrap"><p class="note">VST is a registered trademark of Steinberg Media Technologies GmbH.</p></section>
+</main>
 <footer class="site-footer">
-    <div class="footer-social">
-        <a href="https://open.spotify.com/artist/3OGoSdHCFrG0wLdROotkfY" target="_blank" rel="noopener">Spotify</a>
-        <a href="https://youtube.com/@tzeke000" target="_blank" rel="noopener">YouTube</a>
-        <a href="https://www.instagram.com/tzeke000/" target="_blank" rel="noopener">Instagram</a>
-        <a href="https://www.tiktok.com/@tzeke000" target="_blank" rel="noopener">TikTok</a>
-        <a href="https://on.soundcloud.com/QuRZXoaB4cUPxlv3PZ" target="_blank" rel="noopener">SoundCloud</a>
-        <a href="https://twitter.com/tzeke0001" target="_blank" rel="noopener">Twitter / X</a>
+    <div class="wrap">
+        <nav aria-label="All pages"><a href="index.html">Home</a><a href="listen.html">Listen</a><a href="social.html">Social</a><a href="epk.html">Press kit</a><a href="music.html">Music</a><a href="discography.html">Releases</a><a href="visuals.html">Visuals</a><a href="plugins.html" aria-current=page>Plugins</a><a href="bio.html">About</a><a href="contact.html">Contact</a></nav>
+        <nav aria-label="Tzeke000 elsewhere"><a href="https://www.instagram.com/tzeke000/" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@tzeke000" target="_blank" rel="noopener">TikTok</a><a href="https://twitter.com/tzeke0001" target="_blank" rel="noopener">X</a><a href="https://www.youtube.com/@tzeke000" target="_blank" rel="noopener">YouTube</a><a href="https://open.spotify.com/artist/3OGoSdHCFrG0wLdROotkfY" target="_blank" rel="noopener">Spotify</a><a href="https://on.soundcloud.com/QuRZXoaB4cUPxlv3PZ" target="_blank" rel="noopener">SoundCloud</a></nav>
+        <small>&copy; 2026 Tzeke000 Studios. All rights reserved.</small>
     </div>
-    <small>&copy; <span data-year>2026</span> Tzeke000 Studios — All Rights Reserved</small>
 </footer>
-
 <script src="main.js"></script>
-<script data-goatcounter="https://tzeke000.goatcounter.com/count"
-        async src="//gc.zgo.at/count.js"></script>
+<script data-goatcounter="https://tzeke000.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

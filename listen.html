@@ -2,121 +2,49 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tzeke000 — Listen Now</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Tzeke000: listen now</title>
     <meta name="description" content="One link, every platform. Pick where you want to listen to Tzeke000.">
-    <meta name="theme-color" content="#07070d">
-    <link rel="icon" type="image/png" href="Tzeke000icon.png">
+    <meta name="theme-color" content="#080716">
+    <link rel="canonical" href="https://tzeke000.github.io/listen.html">
+    <link rel="icon" type="image/png" href="icons/icon-192.png">
     <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
     <link rel="manifest" href="manifest.webmanifest">
-    <meta property="og:type" content="music.song">
+    <meta property="og:type" content="website">
     <meta property="og:site_name" content="Tzeke000 Studios">
-    <meta property="og:title" content="Tzeke000 — Listen Now">
+    <meta property="og:title" content="Tzeke000: listen now">
     <meta property="og:description" content="One link, every platform. Pick where you want to listen to Tzeke000.">
     <meta property="og:url" content="https://tzeke000.github.io/listen.html">
     <meta property="og:image" content="https://tzeke000.github.io/og/og-listen.png">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Tzeke000 — Listen Now">
-    <meta name="twitter:description" content="One link, every platform. Pick where you want to listen to Tzeke000.">
-    <meta name="twitter:image" content="https://tzeke000.github.io/og/og-listen.png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="styles.css">
-    <style>
-      .platforms { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; margin-top:8px; }
-      .platforms a { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:6px;
-        min-height:96px; padding:18px 14px; font-weight:600; color:#fff;
-        background:var(--surface); border:1px solid var(--border); border-radius:14px;
-        text-align:center; transition:transform .2s ease, border-color .2s ease, background .2s ease; }
-      .platforms a:hover { transform:translateY(-3px); border-color:var(--magenta); background:var(--surface-2); }
-      .platforms a small { color:var(--muted); font-weight:500; }
-      .platforms a[data-suggested="1"] { border-color:var(--magenta); box-shadow:0 0 0 1px rgba(255,45,149,.35), 0 0 40px -10px rgba(255,45,149,.35); }
-      .platforms a[data-suggested="1"]::after { content:"Suggested"; position:absolute; transform:translate(0,-44px);
-        font-size:.7rem; letter-spacing:.18em; text-transform:uppercase; color:var(--magenta); }
-      .platforms a { position:relative; }
-    </style>
 </head>
-<body>
-
-<canvas id="bg-canvas" aria-hidden="true"></canvas>
-
+<body class="p-listen">
+<a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
-    <a class="brand" href="index.html">
-        <img src="Tzeke000icon.png" alt="Tzeke000 logo" width="34" height="34" decoding="async">
-        Tzeke000
-    </a>
-        <button class="audio-toggle" data-audio-toggle data-audio-src="/audio/site-loop.mp3" type="button" aria-label="Play site music" aria-pressed="false">
-        <svg class="icon-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
-        <svg class="icon-pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>
-    </button>
-    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
-        <span></span><span></span><span></span>
-    </button>
-    <ul class="nav-links" id="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="bio.html">Biography</a></li>
-        <li><a href="music.html">Music</a></li>
-        <li><a href="discography.html">Discography</a></li>
-        <li><a href="visuals.html">Visuals</a></li>
-        <li><a href="plugins.html">Plugins</a></li>
-        <li><a href="social.html">Social</a></li>
-        <li><a href="epk.html">Press</a></li>
-        <li><a href="contact.html">Contact</a></li>
-    </ul>
+    <a class="brand" href="index.html"><img src="img/logo.webp" alt="" width="63" height="132">Tzeke000</a>
+    <nav aria-label="Main"><a href="music.html">Music</a><a href="discography.html">Releases</a><a href="visuals.html">Visuals</a><a href="plugins.html">Plugins</a><a href="bio.html">About</a><a href="contact.html">Contact</a></nav>
 </header>
-
-<section class="section reveal">
-    <div class="section-head">
-        <span class="eyebrow">One Link · Every Platform</span>
-        <h2>Listen to <span class="gradient-text">Tzeke000</span></h2>
-        <p>Pick your favourite service — your device's default is suggested first.</p>
-    </div>
-
-    <div class="card">
-        <iframe class="embed-frame" title="Tzeke000 — latest release on Spotify" style="height:380px"
-            src="https://open.spotify.com/embed/album/58b5uz4leKL0sfmOHb9FM9"
-            allow="encrypted-media" loading="lazy"></iframe>
-        <div class="platforms" data-listen-platforms>
-            <a href="https://open.spotify.com/artist/3OGoSdHCFrG0wLdROotkfY" target="_blank" rel="noopener" data-platform="spotify">
-                Spotify <small>Stream on Spotify</small>
-            </a>
-            <a href="https://music.apple.com/us/artist/tzeke000/1496483739" target="_blank" rel="noopener" data-platform="apple">
-                Apple Music <small>Play on Apple Music</small>
-            </a>
-            <a href="https://www.youtube.com/@tzeke000" target="_blank" rel="noopener" data-platform="youtube">
-                YouTube <small>Watch on YouTube</small>
-            </a>
-            <a href="https://music.youtube.com/channel/UC_KronLt3Lr6QXPFJktc8fQ" target="_blank" rel="noopener" data-platform="youtube-music">
-                YouTube Music <small>Listen on YT Music</small>
-            </a>
-            <a href="https://www.amazon.com/music/player/artists/B0847TNFV1/tzeke000" target="_blank" rel="noopener" data-platform="amazon">
-                Amazon Music <small>Play on Amazon</small>
-            </a>
-            <a href="https://on.soundcloud.com/QuRZXoaB4cUPxlv3PZ" target="_blank" rel="noopener" data-platform="soundcloud">
-                SoundCloud <small>Stream on SoundCloud</small>
-            </a>
-        </div>
-        <p style="color:var(--muted);margin:18px 0 0;text-align:center">
-            Looking for the full catalogue? See the <a href="discography.html">discography</a>.
-        </p>
+<main id="main">
+<section class="wrap listen-page">
+    <button class="cover" type="button" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c2/31/79/c2317999-49fe-1199-d010-f7739d1ffb9d/mzaf_2662786106763641075.plus.aac.p.m4a" aria-label="Play 30 seconds of Yeah!"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fa/bf/2c/fabf2c57-de54-9980-bbcd-4f38c5c0fbaa/artwork.jpg/600x600bb.webp" alt="Cover of Yeah!" width="600" height="600" fetchpriority="high"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M7 4v16l13-8z"/><path class="i-stop" d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></button>
+    <div>
+        <h1 style="--n:5">Yeah!</h1>
+        <p>Newest single by Tzeke000. Tap the cover to hear 30 seconds, then pick your app.</p>
+        <div class="platforms" data-listen-platforms><a href="https://open.spotify.com/artist/3OGoSdHCFrG0wLdROotkfY" target="_blank" rel="noopener" data-platform="spotify">Spotify</a><a href="https://music.apple.com/us/artist/tzeke000/1496483739" target="_blank" rel="noopener" data-platform="apple">Apple Music</a><a href="https://www.youtube.com/@tzeke000" target="_blank" rel="noopener" data-platform="youtube">YouTube</a><a href="https://music.youtube.com/channel/UC_KronLt3Lr6QXPFJktc8fQ" target="_blank" rel="noopener" data-platform="youtube-music">YouTube Music</a><a href="https://www.amazon.com/music/player/artists/B0847TNFV1/tzeke000" target="_blank" rel="noopener" data-platform="amazon">Amazon Music</a><a href="https://on.soundcloud.com/QuRZXoaB4cUPxlv3PZ" target="_blank" rel="noopener" data-platform="soundcloud">SoundCloud</a></div>
+        <p><a href="discography.html">All releases</a></p>
     </div>
 </section>
-
+</main>
 <footer class="site-footer">
-    <div class="footer-social">
-        <a href="https://open.spotify.com/artist/3OGoSdHCFrG0wLdROotkfY" target="_blank" rel="noopener">Spotify</a>
-        <a href="https://youtube.com/@tzeke000" target="_blank" rel="noopener">YouTube</a>
-        <a href="https://www.instagram.com/tzeke000/" target="_blank" rel="noopener">Instagram</a>
-        <a href="https://www.tiktok.com/@tzeke000" target="_blank" rel="noopener">TikTok</a>
-        <a href="https://on.soundcloud.com/QuRZXoaB4cUPxlv3PZ" target="_blank" rel="noopener">SoundCloud</a>
-        <a href="https://twitter.com/tzeke0001" target="_blank" rel="noopener">Twitter / X</a>
+    <div class="wrap">
+        <nav aria-label="All pages"><a href="index.html">Home</a><a href="listen.html" aria-current=page>Listen</a><a href="social.html">Social</a><a href="epk.html">Press kit</a><a href="music.html">Music</a><a href="discography.html">Releases</a><a href="visuals.html">Visuals</a><a href="plugins.html">Plugins</a><a href="bio.html">About</a><a href="contact.html">Contact</a></nav>
+        <nav aria-label="Tzeke000 elsewhere"><a href="https://www.instagram.com/tzeke000/" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@tzeke000" target="_blank" rel="noopener">TikTok</a><a href="https://twitter.com/tzeke0001" target="_blank" rel="noopener">X</a><a href="https://www.youtube.com/@tzeke000" target="_blank" rel="noopener">YouTube</a><a href="https://open.spotify.com/artist/3OGoSdHCFrG0wLdROotkfY" target="_blank" rel="noopener">Spotify</a><a href="https://on.soundcloud.com/QuRZXoaB4cUPxlv3PZ" target="_blank" rel="noopener">SoundCloud</a></nav>
+        <small>&copy; 2026 Tzeke000 Studios. All rights reserved.</small>
     </div>
-    <small>&copy; <span data-year>2026</span> Tzeke000 Studios — All Rights Reserved</small>
 </footer>
-
 <script src="main.js"></script>
-<script data-goatcounter="https://tzeke000.goatcounter.com/count"
-        async src="//gc.zgo.at/count.js"></script>
+<script data-goatcounter="https://tzeke000.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

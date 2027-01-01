@@ -1,0 +1,380 @@
+[
+ {
+  "name": "Yeah!",
+  "type": "Single",
+  "tracks": 1,
+  "date": "2026-11-21",
+  "apple": "https://music.apple.com/us/album/yeah-single/6826967751",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fa/bf/2c/fabf2c57-de54-9980-bbcd-4f38c5c0fbaa/artwork.jpg/{s}x{s}bb.webp",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c2/31/79/c2317999-49fe-1199-d010-f7739d1ffb9d/mzaf_2662786106763641075.plus.aac.p.m4a"
+ },
+ {
+  "name": "Spooky v2",
+  "type": "Single",
+  "tracks": 1,
+  "date": "2026-10-23",
+  "apple": "https://music.apple.com/us/album/spooky-v2-single/6823395198",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/10/b0/c9/10b0c956-c984-2234-f48f-91504687a38d/artwork.jpg/{s}x{s}bb.webp",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c2/32/5b/c2325b6c-c6b0-3e37-e789-8cf88407b583/mzaf_12000538677363342892.plus.aac.p.m4a"
+ },
+ {
+  "name": "Heart",
+  "type": "Single",
+  "tracks": 1,
+  "date": "2026-05-31",
+  "apple": "https://music.apple.com/us/album/heart-single/6772822245",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/90/5f/f1/905ff141-e699-4822-957d-25e85ea9d739/artwork.jpg/{s}x{s}bb.webp",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/95/e5/49/95e549de-c22c-07a0-3b38-c189ae9e945f/mzaf_15876156923881852271.plus.aac.p.m4a"
+ },
+ {
+  "name": "Sugar Coated Lies",
+  "type": "Single",
+  "tracks": 1,
+  "date": "2026-03-02",
+  "apple": "https://music.apple.com/us/album/sugar-coated-lies-single/1880620187",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7e/f8/22/7ef8220d-54ab-62d0-c314-c395fe3faf26/artwork.jpg/{s}x{s}bb.webp",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/48/84/ff48843c-9542-af29-fe95-ffc24a6ca25c/mzaf_2466732305286411536.plus.aac.p.m4a"
+ },
+ {
+  "name": "Winter's Veil",
+  "type": "Single",
+  "tracks": 1,
+  "date": "2025-12-15",
+  "apple": "https://music.apple.com/us/album/winters-veil-single/1858800947",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/22/16/aa/2216aa1c-b37a-def6-536f-c4591925592b/artwork.jpg/{s}x{s}bb.webp",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f1/b7/82/f1b7826e-26fa-f8b8-e202-7e2f42f37541/mzaf_15530175010660973307.plus.aac.p.m4a"
+ },
+ {
+  "name": "IDK When It Started",
+  "type": "Single",
+  "tracks": 1,
+  "date": "2025-05-09",
+  "apple": "https://music.apple.com/us/album/idk-when-it-started-single/1808605647",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ec/f9/c1/ecf9c1cb-1709-2f1c-fb93-b9c72cf76502/artwork.jpg/{s}x{s}bb.webp",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/48/bb/88/48bb8811-d46a-f875-3b38-99656491b461/mzaf_13172588218000782740.plus.aac.p.m4a"
+ },
+ {
+  "name": "Our Love",
+  "type": "Single",
+  "tracks": 1,
+  "date": "2025-04-03",
+  "apple": "https://music.apple.com/us/album/our-love-single/1795001032",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e0/2a/73/e02a7330-6015-9461-5aa5-8efbee9d50e2/S_A8721162157105.jpg/{s}x{s}bb.webp",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2d/c0/43/2dc043b6-186f-2d95-18e5-a07f01f617e7/mzaf_9081788509547121305.plus.aac.p.m4a"
+ },
+ {
+  "name": "Moment I Saw You",
+  "type": "Single",
+  "tracks": 1,
+  "date": "2025-02-01",
+  "apple": "https://music.apple.com/us/album/moment-i-saw-you-single/1788923182",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/49/ee/e8/49eee81b-5af0-9703-fcd9-55e6c10fd4f9/S_A8721162118359.jpg/{s}x{s}bb.webp",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/79/18/10/79181053-4630-cc60-30f7-8621c639428f/mzaf_13830121619253817628.plus.aac.p.m4a"
+ },
+ {
+  "name": "Pedal to the Metal (Slowed and Reverb)",
+  "type": "Single",
+  "tracks": 1,
+  "date": "2024-12-27",
+  "apple": "https://music.apple.com/us/album/pedal-to-the-metal-slowed-and-reverb-single/1785640080",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5b/6b/2a/5b6b2a3f-9daf-d462-a099-f3698a15995b/S_A8721162114658.jpg/{s}x{s}bb.webp",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/14/ca/cd/14cacd43-bfca-c9d6-95ce-329e1c4248d2/mzaf_7973493987573967946.plus.aac.p.m4a"
+ },
+ {
+  "name": "Phonk! Reaper Rider",
+  "type": "EP",
+  "tracks": 6,
+  "date": "2024-11-15",
+  "apple": "https://music.apple.com/us/album/phonk-reaper-rider-ep/1771647989",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8a/8c/0b/8a8c0bee-7ccc-e794-5c58-2d9303234c01/S_A8721162028412.jpg/{s}x{s}bb.webp",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/73/49/3a734941-4d25-b481-8eae-d59a8e6d512e/mzaf_12322401430825026595.plus.aac.p.m4a"
+ },
+ {
+  "name": "Connection",
+  "type": "Single",
+  "tracks": 1,
+  "date": "2024-03-14",
+  "apple": "https://music.apple.com/us/album/connection-single/1727563875",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5b/2e/7a/5b2e7a93-c0bb-58ff-13bb-171c488d7fbc/S_A8720357826161.jpg/{s}x{s}bb.webp",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/02/6d/7d/026d7dfd-7bab-d9c0-ebb8-cf8f51bd58dd/mzaf_16652955161606676938.plus.aac.p.m4a"
+ },
+ {
+  "name": "One more",
+  "type": "Single",
+  "tracks": 1,
+  "date": "2024-02-12",
+  "apple": "https://music.apple.com/us/album/one-more-single/1807724615",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/16/43/d6/1643d63e-d25c-f27a-fdee-d5c41ae0bcfb/artwork.jpg/{s}x{s}bb.webp",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/47/48/16/474816f2-b49c-7aab-40da-768c29a1ea35/mzaf_12696498489540166162.plus.aac.p.m4a"
+ },
+ {
+  "name": "For All the Places",
+  "type": "Album",
+  "tracks": 15,
+  "date": "2024-02-12",
+  "apple": "https://music.apple.com/us/album/for-all-the-places/1819195029",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3a/f2/0a/3af20af8-6021-8e2f-b1b7-b4da47841794/artwork.jpg/{s}x{s}bb.webp",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4a/77/6f/4a776fb2-1ba1-e2e3-6b76-ebab6bcaf2a5/mzaf_17855252180592290399.plus.aac.p.m4a"
+ },
+ {
+  "name": "Chasing You",
+  "type": "Single",
+  "tracks": 1,
+  "date": "2024-02-12",
+  "apple": "https://music.apple.com/us/album/chasing-you-single/1802129838",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/19/b7/a9/19b7a910-1d49-6fef-9917-9bb4d6bfbce0/artwork.jpg/{s}x{s}bb.webp",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/a0/4e/89a04ed5-b85b-8729-3082-68b2681a1b8a/mzaf_5481432620251441602.plus.aac.p.m4a"
+ },
+ {
+  "name": "AreYouThere",
+  "type": "Single",
+  "tracks": 1,
+  "date": "2024-02-12",
+  "apple": "https://music.apple.com/us/album/areyouthere-single/1808350222",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/98/9d/ac/989dac4b-f75f-461e-b798-83892e2a7269/artwork.jpg/{s}x{s}bb.webp",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/61/fe/cf61fe98-6b8f-f4b1-04b3-770ac2858bd0/mzaf_9330874303890574311.plus.aac.p.m4a"
+ },
+ {
+  "name": "Coming Down",
+  "type": "Single",
+  "tracks": 1,
+  "date": "2023-08-20",
+  "apple": "https://music.apple.com/us/album/coming-down-single/1701602569",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/41/b2/a5/41b2a51e-a76d-781b-ff2d-2f18d9644448/S_A8720357771836.jpg/{s}x{s}bb.webp",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d0/16/a0/d016a063-134d-4d6d-9cff-287d8045bc4d/mzaf_12732573890294946643.plus.aac.p.m4a"
+ },
+ {
+  "name": "A Moment",
+  "type": "Single",
+  "tracks": 1,
+  "date": "2023-05-04",
+  "apple": "https://music.apple.com/us/album/a-moment-single/1683404737",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b4/85/c6/b485c6ec-27d0-7fab-a0b6-c3a358777a16/S_A8720357531836.jpg/{s}x{s}bb.webp",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/fc/eb/2e/fceb2e59-97a0-e98b-333e-313a12589151/mzaf_15943394090731440061.plus.aac.p.m4a"
+ },
+ {
+  "name": "Bells",
+  "type": "Single",
+  "tracks": 1,
+  "date": "2023-01-10",
+  "apple": "https://music.apple.com/us/album/bells-single/1649923774",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/39/4d/4f/394d4ff7-7fca-7425-8b74-98ceb321890f/S_A8720357121198.jpg/{s}x{s}bb.webp",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/e2/ef/3f/e2ef3f04-108d-1cf3-9a3c-9758b146c4a4/mzaf_14197141136155103740.plus.aac.p.m4a"
+ },
+ {
+  "name": "Dandelion",
+  "type": "Single",
+  "tracks": 1,
+  "date": "2022-05-20",
+  "apple": "https://music.apple.com/us/album/dandelion-single/1622642544",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/93/6e/3f/936e3fe7-e1b5-eee1-449a-954d7b65aea1/S_A8720356985067.jpg/{s}x{s}bb.webp",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/84/2f/91/842f91ce-122b-745b-18d0-7fc80b48807a/mzaf_6103938828386160702.plus.aac.p.m4a"
+ },
+ {
+  "name": "Rest Ye Merry Gentlemen",
+  "type": "Single",
+  "tracks": 1,
+  "date": "2021-12-31",
+  "apple": "https://music.apple.com/us/album/rest-ye-merry-gentlemen-single/1600893818",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/4d/dc/f0/4ddcf05c-a5d4-f656-56cf-e4a7beb8bcd3/S_A8720356858200.jpg/{s}x{s}bb.webp",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/1a/96/3c/1a963cf2-553b-f9ad-da1d-a94074e2815c/mzaf_2799536520420354882.plus.aac.p.m4a"
+ },
+ {
+  "name": "Spooky",
+  "type": "Single",
+  "tracks": 1,
+  "date": "2021-10-18",
+  "apple": "https://music.apple.com/us/album/spooky-single/1589125299",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ed/66/5b/ed665b36-5ec5-14f8-8b16-4fdc8c4662d2/S_A8720356787296.jpg/{s}x{s}bb.webp",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a4/8b/24/a48b24e2-46d6-a116-afd8-ee5daf1e41bb/mzaf_9026605069226486372.plus.aac.p.m4a"
+ },
+ {
+  "name": "Spatial Planes",
+  "type": "Album",
+  "tracks": 12,
+  "date": "2021-01-04",
+  "apple": "https://music.apple.com/us/album/spatial-planes/1547790208",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3c/31/b4/3c31b491-fa56-cd72-196e-bee826314067/S_A193339673394.jpg/{s}x{s}bb.webp",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/01/fc/a2/01fca22e-622f-af16-c289-77c47eada103/mzaf_18305094274718108390.plus.aac.p.m4a"
+ },
+ {
+  "name": "Last Ones",
+  "type": "Single",
+  "tracks": 1,
+  "date": "2020-11-12",
+  "apple": "https://music.apple.com/us/album/last-ones-single/1538428443",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/19/9e/86/199e86ba-c02f-f869-fd54-5784b3ceb0a0/S_A193339547718.jpg/{s}x{s}bb.webp",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/12/28/95/1228954e-1a1b-a8b1-0e78-0dd67bc00aed/mzaf_13266143180587407482.plus.aac.p.m4a"
+ },
+ {
+  "name": "2Bfree",
+  "type": "Single",
+  "tracks": 1,
+  "date": "2020-08-26",
+  "apple": "https://music.apple.com/us/album/2bfree-single/1528003936",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/da/d1/c5/dad1c505-ab53-bbf9-f0bf-5b7b278e811f/S_A193339422992.jpg/{s}x{s}bb.webp",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/fb/69/30/fb69303d-ec4c-6df6-aa5c-9cb2ae8925a9/mzaf_4827221402840109792.plus.aac.p.m4a"
+ },
+ {
+  "name": "Bullet",
+  "type": "Album",
+  "tracks": 11,
+  "date": "2020-05-20",
+  "apple": "https://music.apple.com/us/album/bullet/1512153134",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/5c/37/99/5c37991d-0e4a-5704-645e-8449240eeebe/S_A193339297057.jpg/{s}x{s}bb.webp",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/1f/3a/1d/1f3a1d95-3051-6255-49e9-aedc8efb83e6/mzaf_15849100236034840777.plus.aac.p.m4a"
+ },
+ {
+  "name": "The Sun",
+  "type": "Single",
+  "tracks": 1,
+  "date": "2020-04-18",
+  "apple": "https://music.apple.com/us/album/the-sun-single/1507199098",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/f1/e2/f8/f1e2f82b-7c38-e478-d3f0-50e3af749324/S_A193339270159.jpg/{s}x{s}bb.webp",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/47/0e/3d/470e3d0f-d443-0f7c-dc75-4f48ce33adde/mzaf_5251039362182108738.plus.aac.p.m4a"
+ },
+ {
+  "name": "Uprise",
+  "type": "Single",
+  "tracks": 1,
+  "date": "2020-04-08",
+  "apple": "https://music.apple.com/us/album/uprise-single/1505056208",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/41/ac/ec/41acec63-6f02-ea1c-009c-9eff8f3c64ea/S_A193339262703.jpg/{s}x{s}bb.webp",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/8d/5b/38/8d5b3893-955d-7132-bc8f-3c34f0733b90/mzaf_18357996786025119209.plus.aac.p.m4a"
+ },
+ {
+  "name": "Łukså",
+  "type": "Single",
+  "tracks": 1,
+  "date": "2020-04-04",
+  "apple": "https://music.apple.com/us/album/%C5%82uks%C3%A5-single/1504413011",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/ee/16/7d/ee167daf-8bbb-89ec-2d90-cb0dcbbde39c/S_A193339261508.jpg/{s}x{s}bb.webp",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/1f/c4/83/1fc48377-7858-0b14-17cd-e56110569431/mzaf_3715132669251441985.plus.aac.p.m4a"
+ },
+ {
+  "name": "Renounce",
+  "type": "Single",
+  "tracks": 1,
+  "date": "2020-04-04",
+  "apple": "https://music.apple.com/us/album/renounce-single/1504412828",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/9e/3b/14/9e3b1462-d536-5ae6-c723-9b0836a4a642/S_A193339261478.jpg/{s}x{s}bb.webp",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/e3/fd/37/e3fd37f3-4786-eb04-1e41-52fd2d00a21c/mzaf_4180626293315611342.plus.aac.p.m4a"
+ },
+ {
+  "name": "Dub Brain",
+  "type": "Album",
+  "tracks": 9,
+  "date": "2020-04-04",
+  "apple": "https://music.apple.com/us/album/dub-brain/1504413031",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/ef/10/e1/ef10e18a-fdcc-0732-e8d8-11049de353ea/S_A193339261522.jpg/{s}x{s}bb.webp",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/5c/32/89/5c32893a-a2ea-7a45-6311-0a90e03e1d44/mzaf_4875450399629926446.plus.aac.p.m4a"
+ },
+ {
+  "name": "Recherché",
+  "type": "Single",
+  "tracks": 1,
+  "date": "2020-04-03",
+  "apple": "https://music.apple.com/us/album/recherch%C3%A9-single/1504203034",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/e3/37/04/e3370443-9b6d-a8ef-a31d-e36f27793ae9/S_A193339260983.jpg/{s}x{s}bb.webp",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/19/a9/76/19a9769a-e56d-9ce8-45c0-e1f1e3e8ceb2/mzaf_12552509015379754489.plus.aac.p.m4a"
+ },
+ {
+  "name": "The Tøur",
+  "type": "Single",
+  "tracks": 1,
+  "date": "2020-03-29",
+  "apple": "https://music.apple.com/us/album/the-t%C3%B8ur-single/1503645283",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/6b/4a/1a/6b4a1a7b-f380-8bf3-4ab8-0456d2b908d6/S_A193339259741.jpg/{s}x{s}bb.webp",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/8f/d7/42/8fd74204-1e66-d414-2db7-5efe2d943e48/mzaf_11490903833761500235.plus.aac.p.m4a"
+ },
+ {
+  "name": "Breakable",
+  "type": "Single",
+  "tracks": 1,
+  "date": "2020-03-29",
+  "apple": "https://music.apple.com/us/album/breakable-single/1503293398",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/26/c9/d7/26c9d770-3e42-361b-1e07-5cf743435925/S_A193339259239.jpg/{s}x{s}bb.webp",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/a7/42/4f/a7424ff3-a4fc-df67-4e32-d276bfa105f0/mzaf_931114290845798330.plus.aac.p.m4a"
+ },
+ {
+  "name": "Çrønexa",
+  "type": "Single",
+  "tracks": 1,
+  "date": "2020-03-08",
+  "apple": "https://music.apple.com/us/album/%C3%A7r%C3%B8nexa-single/1502730759",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/f3/41/58/f3415878-d462-a560-9082-a332890c91b4/S_A193339253695.jpg/{s}x{s}bb.webp",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/95/6b/d9/956bd9c9-83c5-3706-80e6-6b5a4b0688a9/mzaf_8227016576226641063.plus.aac.p.m4a"
+ },
+ {
+  "name": "Brazen",
+  "type": "Single",
+  "tracks": 1,
+  "date": "2020-02-23",
+  "apple": "https://music.apple.com/us/album/brazen-single/1498814717",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/57/df/d9/57dfd9ee-cf5e-3e58-53c4-4d52a47bd0a6/S_A193339247809.jpg/{s}x{s}bb.webp",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/3c/24/3e/3c243e57-4e2f-8fb6-3c89-1425f0e8fc24/mzaf_9770450251594318353.plus.aac.p.m4a"
+ },
+ {
+  "name": "The Edge",
+  "type": "Single",
+  "tracks": 1,
+  "date": "2020-02-22",
+  "apple": "https://music.apple.com/us/album/the-edge-single/1498799637",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0a/3a/d1/0a3ad12d-53ec-14e7-027c-489e9c161ac2/S_A193339247793.jpg/{s}x{s}bb.webp",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/a1/71/01/a171018d-7993-fd5a-6e05-5f51aea99f80/mzaf_6486368701579073291.plus.aac.p.m4a"
+ },
+ {
+  "name": "Low Beats",
+  "type": "Single",
+  "tracks": 1,
+  "date": "2020-02-21",
+  "apple": "https://music.apple.com/us/album/low-beats-single/1498319019",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/7e/c6/fc/7ec6fc7d-45d7-e20b-852f-8ac98d6d3d0c/S_A193339246697.jpg/{s}x{s}bb.webp",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/cf/5e/51/cf5e51be-1cf4-860a-2228-4d3a1c38a40f/mzaf_11519250178827702018.plus.aac.p.m4a"
+ },
+ {
+  "name": "Chill",
+  "type": "Single",
+  "tracks": 1,
+  "date": "2020-02-21",
+  "apple": "https://music.apple.com/us/album/chill-single/1498318704",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/c2/50/31/c25031ef-edeb-4146-e88a-df6fe6d83f66/S_A193339246642.jpg/{s}x{s}bb.webp",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/45/2e/4f/452e4f8b-32d9-57cd-a571-a5246f4ce3da/mzaf_3286624472625843489.plus.aac.p.m4a"
+ },
+ {
+  "name": "Neo",
+  "type": "Single",
+  "tracks": 1,
+  "date": "2020-02-18",
+  "apple": "https://music.apple.com/us/album/neo-single/1498318647",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/6e/ca/3c/6eca3cc7-a47a-0df7-97d2-4c47e6907dc3/S_A193339246659.jpg/{s}x{s}bb.webp",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/23/15/f3/2315f3e9-6040-1837-4992-5fb4966e6089/mzaf_18168519542743129038.plus.aac.p.m4a"
+ },
+ {
+  "name": "Resonance",
+  "type": "Single",
+  "tracks": 1,
+  "date": "2020-02-07",
+  "apple": "https://music.apple.com/us/album/resonance-single/1496484555",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/dd/ea/63/ddea63df-f6d9-dfd1-eb21-c497eeacef27/S_A193339242576.jpg/{s}x{s}bb.webp",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/bf/6b/df/bf6bdfc7-e8e0-107d-a23c-be6dde33a63e/mzaf_7651642121343417890.plus.aac.p.m4a"
+ },
+ {
+  "name": "Star Bright",
+  "type": "Single",
+  "tracks": 1,
+  "date": "2020-02-05",
+  "apple": "https://music.apple.com/us/album/star-bright-single/1496483736",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/08/c0/1d/08c01d1c-401e-9185-1106-9bd236e3e1ef/S_A193339242477.jpg/{s}x{s}bb.webp",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/ad/8b/c3/ad8bc36a-a189-7133-3d94-4862f0455242/mzaf_14346348581218843512.plus.aac.p.m4a"
+ },
+ {
+  "name": "Gälløw",
+  "type": "Single",
+  "tracks": 1,
+  "date": "",
+  "apple": "https://music.apple.com/us/album/g%C3%A4ll%C3%B8w-single/1500118002",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f9/8f/11/f98f11f1-56c4-542f-04fd-7087841e3aad/S_A193339248172.jpg/{s}x{s}bb.webp",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/92/80/3d/92803d16-2590-6db3-4aa0-b4e48836c9e3/mzaf_8097106509952647621.plus.aac.p.m4a"
+ }
+]

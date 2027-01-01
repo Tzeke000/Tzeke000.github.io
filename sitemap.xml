@@ -3,6 +3,8 @@
   <url><loc>https://tzeke000.github.io/</loc><priority>1.0</priority><changefreq>weekly</changefreq></url>
   <url><loc>https://tzeke000.github.io/music.html</loc><priority>0.9</priority><changefreq>weekly</changefreq></url>
   <url><loc>https://tzeke000.github.io/discography.html</loc><priority>0.9</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://tzeke000.github.io/visuals.html</loc><priority>0.9</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://tzeke000.github.io/plugins.html</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
   <url><loc>https://tzeke000.github.io/listen.html</loc><priority>0.9</priority><changefreq>weekly</changefreq></url>
   <url><loc>https://tzeke000.github.io/bio.html</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
   <url><loc>https://tzeke000.github.io/epk.html</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>

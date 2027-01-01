@@ -2,210 +2,138 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tzeke000 Studios — Home</title>
-    <meta name="description" content="Official home of Tzeke000 — Future Bass, EDM and pop. Stream the latest music, watch videos and connect.">
-    <meta name="keywords" content="Tzeke000, music, EDM, future bass, videos, artist">
-    <meta name="theme-color" content="#07070d">
-    <link rel="icon" type="image/png" href="Tzeke000icon.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Tzeke000: future bass, EDM and pop</title>
+    <meta name="description" content="The home of Tzeke000. Play the newest song, see what comes next, and find the music, 3D videos and plugins.">
+    <meta name="theme-color" content="#080716">
+    <link rel="canonical" href="https://tzeke000.github.io/">
+    <link rel="icon" type="image/png" href="icons/icon-192.png">
     <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
     <link rel="manifest" href="manifest.webmanifest">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Tzeke000 Studios">
-    <meta property="og:title" content="Tzeke000 Studios">
-    <meta property="og:description" content="Official home of Tzeke000 — Future Bass, EDM and pop. Stream the latest music, watch videos and connect.">
+    <meta property="og:title" content="Tzeke000: future bass, EDM and pop">
+    <meta property="og:description" content="The home of Tzeke000. Play the newest song, see what comes next, and find the music, 3D videos and plugins.">
     <meta property="og:url" content="https://tzeke000.github.io/">
     <meta property="og:image" content="https://tzeke000.github.io/og-banner.png">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Tzeke000 Studios">
-    <meta name="twitter:description" content="Official home of Tzeke000 — Future Bass, EDM and pop. Stream the latest music, watch videos and connect.">
-    <meta name="twitter:image" content="https://tzeke000.github.io/og-banner.png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="styles.css">
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "MusicGroup",
-      "name": "Tzeke000",
-      "url": "https://tzeke000.github.io/",
-      "image": "https://tzeke000.github.io/og-banner.png",
-      "genre": ["Future Bass", "EDM", "Pop"],
-      "sameAs": [
-        "https://open.spotify.com/artist/3OGoSdHCFrG0wLdROotkfY",
-        "https://youtube.com/@tzeke000",
-        "https://www.instagram.com/tzeke000/",
-        "https://www.tiktok.com/@tzeke000",
-        "https://twitter.com/tzeke0001",
-        "https://on.soundcloud.com/QuRZXoaB4cUPxlv3PZ"
-      ]
-    }
-    </script>
 </head>
-<body>
-
-<canvas id="bg-canvas" aria-hidden="true"></canvas>
-
+<body class="p-index">
+<a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
-    <a class="brand" href="index.html">
-        <img src="Tzeke000icon.png" alt="Tzeke000 logo" width="34" height="34" decoding="async">
-        Tzeke000
-    </a>
-        <button class="audio-toggle" data-audio-toggle data-audio-src="/audio/site-loop.mp3" type="button" aria-label="Play site music" aria-pressed="false">
-        <svg class="icon-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
-        <svg class="icon-pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>
-    </button>
-    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
-        <span></span><span></span><span></span>
-    </button>
-    <ul class="nav-links" id="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="bio.html">Biography</a></li>
-        <li><a href="music.html">Music</a></li>
-        <li><a href="discography.html">Discography</a></li>
-        <li><a href="visuals.html">Visuals</a></li>
-        <li><a href="plugins.html">Plugins</a></li>
-        <li><a href="social.html">Social</a></li>
-        <li><a href="epk.html">Press</a></li>
-        <li><a href="contact.html">Contact</a></li>
-    </ul>
+    <a class="brand" href="index.html"><img src="img/logo.webp" alt="" width="63" height="132">Tzeke000</a>
+    <nav aria-label="Main"><a href="music.html">Music</a><a href="discography.html">Releases</a><a href="visuals.html">Visuals</a><a href="plugins.html">Plugins</a><a href="bio.html">About</a><a href="contact.html">Contact</a></nav>
 </header>
-
+<main id="main">
 <section class="hero">
-    <div class="hero-bg" role="presentation"></div>
-    <canvas id="hero-particles" aria-hidden="true"></canvas>
-    <span class="eyebrow">Future Bass · EDM · Pop</span>
-    <h1>Tzeke000 <span class="gradient-text">Studios</span></h1>
-    <p>New sounds, videos and releases — all in one place. Plug in and press play.</p>
-    <div class="btn-row">
-        <a class="btn btn-primary" href="listen.html">Listen Now</a>
-        <a class="btn" href="social.html">Follow</a>
+    <div class="scene">
+        <picture>
+            <source media="(max-aspect-ratio: 1/1)" srcset="img/harbour-tall.webp">
+            <img src="img/harbour-wide.webp" alt="A glowing cube with the Tzeke000 helmet on it, floating over the water in front of a neon city" fetchpriority="high">
+        </picture>
+        <video muted loop playsinline preload="none" aria-hidden="true" data-wide="img/harbour-wide.mp4" data-tall="img/harbour-tall.mp4"></video>
+    </div>
+    <div class="water wrap">
+        <div>
+            <p class="lead">Tzeke000, newest single</p>
+            <h1 style="--n:5">Yeah!</h1>
+            <div class="listen">
+                <button class="btn btn-play" type="button" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c2/31/79/c2317999-49fe-1199-d010-f7739d1ffb9d/mzaf_2662786106763641075.plus.aac.p.m4a"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M7 4v16l13-8z"/><path class="i-stop" d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg><span>Play 30 seconds</span></button>
+                <a class="btn" href="https://open.spotify.com/artist/3OGoSdHCFrG0wLdROotkfY" target="_blank" rel="noopener"><img src="icons/spotify.svg" alt="" width="20" height="20">Spotify</a>
+                <a class="btn" href="https://music.apple.com/us/album/yeah-single/6826967751" target="_blank" rel="noopener"><img src="icons/applemusic.svg" alt="" width="20" height="20"><span>Apple<span class="wide"> Music</span></span></a>
+                <a class="btn" href="https://www.youtube.com/@tzeke000" target="_blank" rel="noopener"><img src="icons/youtube.svg" alt="" width="20" height="20">YouTube</a>
+            </div>
+        </div>
+        <a class="hero-next" href="#next"><span data-until="2027-01-16"><b>January 16</b> Two new singles</span>
+        <span data-from="2027-01-16" data-until="2027-03-01" hidden><b>February</b> The album, 24 songs</span></a>
     </div>
 </section>
 
-<div class="ticker" aria-hidden="true">
-    <div class="ticker-track">
-        <span class="hot">New Release</span><span>·</span>
-        <span>Out Now</span><span>·</span>
-        <span class="hot">Stream Everywhere</span><span>·</span>
-        <span>Future Bass</span><span>·</span>
-        <span class="hot">Tzeke000</span><span>·</span>
-        <span class="hot">New Release</span><span>·</span>
-        <span>Out Now</span><span>·</span>
-        <span class="hot">Stream Everywhere</span><span>·</span>
-        <span>Future Bass</span><span>·</span>
-        <span class="hot">Tzeke000</span><span>·</span>
-    </div>
-</div>
-
-<section class="section reveal">
-    <div class="section-head">
-        <span class="eyebrow">New Release</span>
-        <h2>Latest Release</h2>
-        <p>Press play on the newest drop.</p>
-    </div>
-    <div class="card">
-        <iframe class="embed-frame" title="Tzeke000 — latest release on Spotify" style="height:380px"
-            src="https://open.spotify.com/embed/album/58b5uz4leKL0sfmOHb9FM9"
-            allow="encrypted-media" loading="lazy"></iframe>
-    </div>
-</section>
-
-<section class="section reveal">
-    <div class="section-head">
-        <span class="eyebrow">Stream</span>
-        <h2>More on Spotify</h2>
-        <p>Dive into the full catalogue.</p>
-    </div>
-    <div class="card">
-        <iframe class="embed-frame" title="Tzeke000 on Spotify" style="height:380px"
-            src="https://open.spotify.com/embed/artist/3OGoSdHCFrG0wLdROotkfY"
-            allow="encrypted-media" loading="lazy"></iframe>
-    </div>
-    <img src="homegif/mv.gif" alt="" class="gif-accent" aria-hidden="true">
-</section>
-
-<section class="section reveal">
-    <div class="section-head">
-        <span class="eyebrow">Watch</span>
-        <h2>Music Videos</h2>
-        <p>A look at the visuals behind the sound.</p>
-    </div>
-    <div class="video-grid">
-        <video controls preload="metadata" poster="hero.JPG">
-            <source src="chasing you video.mp4" type="video/mp4">
-            Your browser does not support the video tag.
-        </video>
-        <video controls preload="metadata" poster="hero.JPG">
-            <source src="heart.mp4" type="video/mp4">
-            Your browser does not support the video tag.
-        </video>
-        <video controls preload="metadata" poster="hero.JPG">
-            <source src="our love yuno edit.mp4" type="video/mp4">
-            Your browser does not support the video tag.
-        </video>
-    </div>
-    <img src="homegif/note.gif" alt="" class="gif-accent" aria-hidden="true">
-</section>
-
-<section class="section reveal">
-    <div class="section-head">
-        <span class="eyebrow">YouTube</span>
-        <h2>From the Channel</h2>
-        <p>The latest uploads, straight from YouTube.</p>
-    </div>
-    <div class="card">
-        <iframe class="embed-frame" style="aspect-ratio:16/9"
-            title="Tzeke000 on YouTube — latest videos"
-            src="https://www.youtube.com/embed/videoseries?list=UU_KronLt3Lr6QXPFJktc8fQ"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen loading="lazy"></iframe>
-    </div>
-</section>
-
-<section class="section reveal">
-    <div class="section-head">
-        <span class="eyebrow">Live</span>
-        <h2>Shows &amp; Tour</h2>
-        <p>Catch Tzeke000 live.</p>
-    </div>
-    <div class="card" style="text-align:center">
-        <p style="margin:0 0 6px;font-weight:600;font-family:'Space Grotesk',sans-serif">No shows announced right now.</p>
-        <p style="color:var(--muted);margin:0 0 18px">Follow to be the first to know when new dates drop.</p>
-        <div class="btn-row">
-            <a class="btn btn-primary" href="https://www.instagram.com/tzeke000/" target="_blank" rel="noopener">Follow on Instagram</a>
-            <a class="btn" href="https://twitter.com/tzeke0001" target="_blank" rel="noopener">Follow on X</a>
+<section class="next wrap" id="next" data-until="2027-04-30">
+    <h2>Coming next</h2>
+    <div class="next-grid">
+        <div class="next-singles" data-until="2027-03-17">
+            <p class="when" data-until="2027-01-16">January 16</p>
+            <p class="when" data-from="2027-01-16" hidden>Out now</p>
+            <h3>Two new singles</h3>
+            <p class="count" data-until="2027-01-16"><span data-days="2027-01-16">2027</span></p>
+            <div data-from="2027-01-16" hidden><a class="btn" href="https://open.spotify.com/artist/3OGoSdHCFrG0wLdROotkfY" target="_blank" rel="noopener">Play on Spotify</a></div>
+        </div>
+        <div class="next-album">
+            <p class="when" data-until="2027-03-01">February</p>
+            <p class="when" data-from="2027-03-01" hidden>Out now</p>
+            <h3>The album, 24 songs</h3>
+            <p class="count" data-until="2027-02-01">2027</p>
+            <p class="count" data-from="2027-02-01" data-until="2027-03-01" hidden>This month</p>
+            <div data-from="2027-03-01" hidden><a class="btn" href="https://open.spotify.com/artist/3OGoSdHCFrG0wLdROotkfY" target="_blank" rel="noopener">Play on Spotify</a></div>
+            <div class="windows" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
         </div>
     </div>
 </section>
 
-<section class="section newsletter reveal">
-    <div class="card" style="text-align:center">
-        <h2>Join the Newsletter</h2>
-        <p>Be the first to hear about new releases and shows.</p>
-        <form id="newsletter-form">
-            <input type="email" id="newsletter-email" placeholder="Enter your email" required>
-            <button type="submit" class="btn btn-primary">Subscribe</button>
-        </form>
+<section class="recent wrap">
+    <h2>Recent songs</h2>
+    <p>Tap a cover to hear 30 seconds.</p>
+    <div class="mosaic"><article class="tile"><button class="cover" type="button" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c2/32/5b/c2325b6c-c6b0-3e37-e789-8cf88407b583/mzaf_12000538677363342892.plus.aac.p.m4a" aria-label="Play 30 seconds of Spooky v2"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/10/b0/c9/10b0c956-c984-2234-f48f-91504687a38d/artwork.jpg/600x600bb.webp" alt="" width="600" height="600" loading="lazy" decoding="async"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M7 4v16l13-8z"/><path class="i-stop" d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></button><h3><a href="https://music.apple.com/us/album/spooky-v2-single/6823395198" target="_blank" rel="noopener">Spooky v2</a></h3><p>2026</p></article><article class="tile"><button class="cover" type="button" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/95/e5/49/95e549de-c22c-07a0-3b38-c189ae9e945f/mzaf_15876156923881852271.plus.aac.p.m4a" aria-label="Play 30 seconds of Heart"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/90/5f/f1/905ff141-e699-4822-957d-25e85ea9d739/artwork.jpg/600x600bb.webp" alt="" width="600" height="600" loading="lazy" decoding="async"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M7 4v16l13-8z"/><path class="i-stop" d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></button><h3><a href="https://music.apple.com/us/album/heart-single/6772822245" target="_blank" rel="noopener">Heart</a></h3><p>2026</p></article><article class="tile"><button class="cover" type="button" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/48/84/ff48843c-9542-af29-fe95-ffc24a6ca25c/mzaf_2466732305286411536.plus.aac.p.m4a" aria-label="Play 30 seconds of Sugar Coated Lies"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7e/f8/22/7ef8220d-54ab-62d0-c314-c395fe3faf26/artwork.jpg/600x600bb.webp" alt="" width="600" height="600" loading="lazy" decoding="async"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M7 4v16l13-8z"/><path class="i-stop" d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></button><h3><a href="https://music.apple.com/us/album/sugar-coated-lies-single/1880620187" target="_blank" rel="noopener">Sugar Coated Lies</a></h3><p>2026</p></article><article class="tile"><button class="cover" type="button" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f1/b7/82/f1b7826e-26fa-f8b8-e202-7e2f42f37541/mzaf_15530175010660973307.plus.aac.p.m4a" aria-label="Play 30 seconds of Winter&#x27;s Veil"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/22/16/aa/2216aa1c-b37a-def6-536f-c4591925592b/artwork.jpg/600x600bb.webp" alt="" width="600" height="600" loading="lazy" decoding="async"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M7 4v16l13-8z"/><path class="i-stop" d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></button><h3><a href="https://music.apple.com/us/album/winters-veil-single/1858800947" target="_blank" rel="noopener">Winter&#x27;s Veil</a></h3><p>2025</p></article><article class="tile"><button class="cover" type="button" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/48/bb/88/48bb8811-d46a-f875-3b38-99656491b461/mzaf_13172588218000782740.plus.aac.p.m4a" aria-label="Play 30 seconds of IDK When It Started"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ec/f9/c1/ecf9c1cb-1709-2f1c-fb93-b9c72cf76502/artwork.jpg/600x600bb.webp" alt="" width="600" height="600" loading="lazy" decoding="async"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M7 4v16l13-8z"/><path class="i-stop" d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></button><h3><a href="https://music.apple.com/us/album/idk-when-it-started-single/1808605647" target="_blank" rel="noopener">IDK When It Started</a></h3><p>2025</p></article></div>
+    <a class="more" href="discography.html">All 42 releases</a>
+</section>
+
+<section class="films">
+    <div class="wrap">
+        <h2>Songs you can see</h2>
+        <p>3D films cut to the beat of one track.</p>
+    </div>
+    <div class="strip" tabindex="0" role="group" aria-label="Film clips">
+        <video data-play src="visuals/phalanx.mp4" poster="visuals/phalanx.jpg" muted loop playsinline preload="none" aria-label="Phalanx, a bronze helmet sliced open by the beat"></video>
+        <video data-play src="visuals/omega.mp4" poster="visuals/omega.jpg" muted loop playsinline preload="none" aria-label="Omega, a black hole inside a stone gate"></video>
+        <video data-play src="visuals/police.mp4" poster="visuals/police.jpg" muted loop playsinline preload="none" aria-label="The chase, a getaway through the city"></video>
+        <video data-play src="visuals/rose.mp4" poster="visuals/rose.jpg" muted loop playsinline preload="none" aria-label="Glass rose, it breaks and grows back"></video>
+        <video data-play src="visuals/yeah.mp4" poster="visuals/yeah.jpg" muted loop playsinline preload="none" aria-label="Yeah!, the cover art as a hologram over the water"></video>
+    </div>
+    <div class="wrap"><a class="more" href="visuals.html">See the films, or order one for your song</a></div>
+</section>
+
+<section class="tools">
+    <div class="tools-pic"><video data-play src="plugins/chainsaw-0.6.mp4" poster="plugins/chainsaw-0.6.jpg" muted loop playsinline preload="none" aria-label="The Chainsaw window, running"></video></div>
+    <div class="tools-text">
+        <h2>Plugins for producers</h2>
+        <p>Chainsaw, Glitchcore, Meltdown and Sweep. Four audio effects for Ableton Live, FL Studio and other VST3 hosts. Coming soon.</p>
+        <a class="more" href="plugins.html">What each one does</a>
     </div>
 </section>
 
-<footer class="site-footer">
-    <div class="footer-social">
-        <a href="https://open.spotify.com/artist/3OGoSdHCFrG0wLdROotkfY" target="_blank" rel="noopener">Spotify</a>
-        <a href="https://youtube.com/@tzeke000" target="_blank" rel="noopener">YouTube</a>
-        <a href="https://www.instagram.com/tzeke000/" target="_blank" rel="noopener">Instagram</a>
-        <a href="https://www.tiktok.com/@tzeke000" target="_blank" rel="noopener">TikTok</a>
-        <a href="https://on.soundcloud.com/QuRZXoaB4cUPxlv3PZ" target="_blank" rel="noopener">SoundCloud</a>
-        <a href="https://twitter.com/tzeke0001" target="_blank" rel="noopener">Twitter / X</a>
+<section class="him">
+    <img src="img/zeke-1.webp" alt="Tzeke000 in a Spartan helmet with a red crest, a bar across his shoulders" width="900" height="1329" loading="lazy">
+    <div>
+        <h2>The one in the helmet</h2>
+        <p>Ezekiel, from the Charlotte area in North Carolina. He grew up with classical music, the piano and the tuba, and started making his own songs in 2016.</p>
+        <a class="more" href="bio.html">His story</a>
     </div>
-    <small>&copy; <span data-year>2026</span> Tzeke000 Studios — All Rights Reserved</small>
-</footer>
+</section>
 
+<section class="signup wrap">
+    <h2>Hear it first</h2>
+    <p>New songs and show dates by email. No shows are booked right now.</p>
+    <form id="newsletter-form" novalidate>
+        <label for="newsletter-email">Your email</label>
+        <div><input type="email" id="newsletter-email" autocomplete="email" required aria-describedby="newsletter-msg"><button type="submit" class="btn btn-play">Sign up</button></div>
+        <p id="newsletter-msg" role="status"></p>
+    </form>
+</section>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MusicGroup","name":"Tzeke000","url":"https://tzeke000.github.io/","image":"https://tzeke000.github.io/og-banner.png","genre":["Future Bass","EDM","Pop"],"sameAs":["https://open.spotify.com/artist/3OGoSdHCFrG0wLdROotkfY","https://music.apple.com/us/artist/tzeke000/1496483739","https://youtube.com/@tzeke000","https://www.instagram.com/tzeke000/","https://www.tiktok.com/@tzeke000","https://twitter.com/tzeke0001","https://on.soundcloud.com/QuRZXoaB4cUPxlv3PZ"]}
+</script>
+</main>
+<footer class="site-footer">
+    <div class="wrap">
+        <nav aria-label="All pages"><a href="index.html" aria-current=page>Home</a><a href="listen.html">Listen</a><a href="social.html">Social</a><a href="epk.html">Press kit</a><a href="music.html">Music</a><a href="discography.html">Releases</a><a href="visuals.html">Visuals</a><a href="plugins.html">Plugins</a><a href="bio.html">About</a><a href="contact.html">Contact</a></nav>
+        <nav aria-label="Tzeke000 elsewhere"><a href="https://www.instagram.com/tzeke000/" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@tzeke000" target="_blank" rel="noopener">TikTok</a><a href="https://twitter.com/tzeke0001" target="_blank" rel="noopener">X</a><a href="https://www.youtube.com/@tzeke000" target="_blank" rel="noopener">YouTube</a><a href="https://open.spotify.com/artist/3OGoSdHCFrG0wLdROotkfY" target="_blank" rel="noopener">Spotify</a><a href="https://on.soundcloud.com/QuRZXoaB4cUPxlv3PZ" target="_blank" rel="noopener">SoundCloud</a></nav>
+        <small>&copy; 2026 Tzeke000 Studios. All rights reserved.</small>
+    </div>
+</footer>
 <script src="main.js"></script>
-<script data-goatcounter="https://tzeke000.goatcounter.com/count"
-        async src="//gc.zgo.at/count.js"></script>
+<script data-goatcounter="https://tzeke000.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

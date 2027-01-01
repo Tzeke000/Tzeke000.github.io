@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: "17 */4 * * *"   # every 4 hours
   workflow_dispatch:          # "Run workflow" button on the Actions tab
+  push:                       # new plugin pictures, coming dates or page texts
+    branches: [main]
+    paths: ["plugins/**", "data/next.json", "_pages/**"]
 
 permissions:
   contents: write
@@ -28,9 +31,14 @@ jobs:
         env:
           SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
           SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
+      - name: All releases
+        run: python scripts/update_releases.py
+        continue-on-error: true
+      - name: Build the pages
+        run: python scripts/build_pages.py
       - name: Commit if changed
         run: |
-          git add data/
+          git add data/ *.html
           if git diff --cached --quiet; then
             echo "Nothing new."
           else

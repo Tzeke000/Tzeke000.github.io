@@ -1,0 +1,78 @@
+Tzeke000: future bass, EDM and pop | The home of Tzeke000. Play the newest song, see what comes next, and find the music, 3D videos and plugins. | og-banner.png
+<section class="hero">
+    <div class="scene">
+        <picture>
+            <source media="(max-aspect-ratio: 1/1)" srcset="img/harbour-tall.webp">
+            <img src="img/harbour-wide.webp" alt="A glowing cube with the Tzeke000 helmet on it, floating over the water in front of a neon city" fetchpriority="high">
+        </picture>
+        <video muted loop playsinline preload="none" aria-hidden="true" data-wide="img/harbour-wide.mp4" data-tall="img/harbour-tall.mp4"></video>
+    </div>
+    <div class="water wrap">
+        <div>
+            <p class="lead">Tzeke000, newest {{new_type}}</p>
+            <h1 style="--n:{{new_len}}">{{new_name}}</h1>
+            <div class="listen">
+                <button class="btn btn-play" type="button" data-preview="{{new_preview}}">{{play}}<span>Play 30 seconds</span></button>
+                <a class="btn" href="{{spotify}}" {{out}}><img src="icons/spotify.svg" alt="" width="20" height="20">Spotify</a>
+                <a class="btn" href="{{new_apple}}" {{out}}><img src="icons/applemusic.svg" alt="" width="20" height="20"><span>Apple<span class="wide"> Music</span></span></a>
+                <a class="btn" href="{{youtube}}" {{out}}><img src="icons/youtube.svg" alt="" width="20" height="20">YouTube</a>
+            </div>
+        </div>
+        <a class="hero-next" href="#next">{{coming_line}}</a>
+    </div>
+</section>
+
+{{coming}}
+
+<section class="recent wrap">
+    <h2>Recent songs</h2>
+    <p>Tap a cover to hear 30 seconds.</p>
+    <div class="mosaic">{{recent}}</div>
+    <a class="more" href="discography.html">All {{count}} releases</a>
+</section>
+
+<section class="films">
+    <div class="wrap">
+        <h2>Songs you can see</h2>
+        <p>3D films cut to the beat of one track.</p>
+    </div>
+    <div class="strip" tabindex="0" role="group" aria-label="Film clips">
+        <video data-play src="visuals/phalanx.mp4" poster="visuals/phalanx.jpg" muted loop playsinline preload="none" aria-label="Phalanx, a bronze helmet sliced open by the beat"></video>
+        <video data-play src="visuals/omega.mp4" poster="visuals/omega.jpg" muted loop playsinline preload="none" aria-label="Omega, a black hole inside a stone gate"></video>
+        <video data-play src="visuals/police.mp4" poster="visuals/police.jpg" muted loop playsinline preload="none" aria-label="The chase, a getaway through the city"></video>
+        <video data-play src="visuals/rose.mp4" poster="visuals/rose.jpg" muted loop playsinline preload="none" aria-label="Glass rose, it breaks and grows back"></video>
+        <video data-play src="visuals/yeah.mp4" poster="visuals/yeah.jpg" muted loop playsinline preload="none" aria-label="Yeah!, the cover art as a hologram over the water"></video>
+    </div>
+    <div class="wrap"><a class="more" href="visuals.html">See the films, or order one for your song</a></div>
+</section>
+
+<section class="tools">
+    <div class="tools-pic">{{media_chainsaw}}</div>
+    <div class="tools-text">
+        <h2>Plugins for producers</h2>
+        <p>Chainsaw, Glitchcore, Meltdown and Sweep. Four audio effects for Ableton Live, FL Studio and other VST3 hosts. Coming soon.</p>
+        <a class="more" href="plugins.html">What each one does</a>
+    </div>
+</section>
+
+<section class="him">
+    <img src="img/zeke-1.webp" alt="Tzeke000 in a Spartan helmet with a red crest, a bar across his shoulders" width="900" height="1329" loading="lazy">
+    <div>
+        <h2>The one in the helmet</h2>
+        <p>Ezekiel, from the Charlotte area in North Carolina. He grew up with classical music, the piano and the tuba, and started making his own songs in 2016.</p>
+        <a class="more" href="bio.html">His story</a>
+    </div>
+</section>
+
+<section class="signup wrap">
+    <h2>Hear it first</h2>
+    <p>New songs and show dates by email. No shows are booked right now.</p>
+    <form id="newsletter-form" novalidate>
+        <label for="newsletter-email">Your email</label>
+        <div><input type="email" id="newsletter-email" autocomplete="email" required aria-describedby="newsletter-msg"><button type="submit" class="btn btn-play">Sign up</button></div>
+        <p id="newsletter-msg" role="status"></p>
+    </form>
+</section>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MusicGroup","name":"Tzeke000","url":"https://tzeke000.github.io/","image":"https://tzeke000.github.io/og-banner.png","genre":["Future Bass","EDM","Pop"],"sameAs":["https://open.spotify.com/artist/3OGoSdHCFrG0wLdROotkfY","https://music.apple.com/us/artist/tzeke000/1496483739","https://youtube.com/@tzeke000","https://www.instagram.com/tzeke000/","https://www.tiktok.com/@tzeke000","https://twitter.com/tzeke0001","https://on.soundcloud.com/QuRZXoaB4cUPxlv3PZ"]}
+</script>

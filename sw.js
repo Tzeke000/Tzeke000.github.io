@@ -1,5 +1,5 @@
 /* Tzeke000 Studios — minimal offline-first service worker */
-const VERSION = "tzeke-v2";
+const VERSION = "tzeke-v3";
 const PRECACHE = [
   "/",
   "/index.html",
@@ -10,10 +10,15 @@ const PRECACHE = [
   "/epk.html",
   "/discography.html",
   "/listen.html",
+  "/visuals.html",
+  "/plugins.html",
   "/404.html",
   "/styles.css",
   "/main.js",
-  "/Tzeke000icon.png",
+  "/fonts/archivo-latin.woff2",
+  "/img/logo.webp",
+  "/img/harbour-wide.webp",
+  "/img/harbour-tall.webp",
   "/icons/icon-192.png",
   "/icons/icon-512.png",
   "/manifest.webmanifest"
@@ -38,6 +43,7 @@ self.addEventListener("fetch", (event) => {
   if (req.method !== "GET") return;
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return; // skip cross-origin
+  if (url.pathname.endsWith(".mp4")) return; // films come in pieces (206), which the cache cannot hold
 
   // HTML, CSS and JS: network-first so site updates reach returning visitors,
   // fall back to cache (and to 404.html offline)

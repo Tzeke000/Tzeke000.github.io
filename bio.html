@@ -2,104 +2,60 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tzeke000 Studios — Biography</title>
-    <meta name="description" content="The story of Tzeke000 — from classical roots in Charlotte, NC to Future Bass and EDM.">
-    <meta name="theme-color" content="#07070d">
-    <link rel="icon" type="image/png" href="Tzeke000icon.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Tzeke000: about</title>
+    <meta name="description" content="Ezekiel is Tzeke000, a future bass, EDM and pop producer from the Charlotte area in North Carolina.">
+    <meta name="theme-color" content="#080716">
+    <link rel="canonical" href="https://tzeke000.github.io/bio.html">
+    <link rel="icon" type="image/png" href="icons/icon-192.png">
     <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
     <link rel="manifest" href="manifest.webmanifest">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Tzeke000 Studios">
-    <meta property="og:title" content="Tzeke000 — Biography">
-    <meta property="og:description" content="The story of Tzeke000 — from classical roots in Charlotte, NC to Future Bass and EDM.">
+    <meta property="og:title" content="Tzeke000: about">
+    <meta property="og:description" content="Ezekiel is Tzeke000, a future bass, EDM and pop producer from the Charlotte area in North Carolina.">
     <meta property="og:url" content="https://tzeke000.github.io/bio.html">
     <meta property="og:image" content="https://tzeke000.github.io/og/og-bio.png">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Tzeke000 — Biography">
-    <meta name="twitter:description" content="The story of Tzeke000 — from classical roots in Charlotte, NC to Future Bass and EDM.">
-    <meta name="twitter:image" content="https://tzeke000.github.io/og/og-bio.png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-
-<canvas id="bg-canvas" aria-hidden="true"></canvas>
-
+<body class="p-bio">
+<a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
-    <a class="brand" href="index.html">
-        <img src="Tzeke000icon.png" alt="Tzeke000 logo" width="34" height="34" decoding="async">
-        Tzeke000
-    </a>
-        <button class="audio-toggle" data-audio-toggle data-audio-src="/audio/site-loop.mp3" type="button" aria-label="Play site music" aria-pressed="false">
-        <svg class="icon-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
-        <svg class="icon-pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>
-    </button>
-    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
-        <span></span><span></span><span></span>
-    </button>
-    <ul class="nav-links" id="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="bio.html">Biography</a></li>
-        <li><a href="music.html">Music</a></li>
-        <li><a href="discography.html">Discography</a></li>
-        <li><a href="visuals.html">Visuals</a></li>
-        <li><a href="plugins.html">Plugins</a></li>
-        <li><a href="social.html">Social</a></li>
-        <li><a href="epk.html">Press</a></li>
-        <li><a href="contact.html">Contact</a></li>
-    </ul>
+    <a class="brand" href="index.html"><img src="img/logo.webp" alt="" width="63" height="132">Tzeke000</a>
+    <nav aria-label="Main"><a href="music.html">Music</a><a href="discography.html">Releases</a><a href="visuals.html">Visuals</a><a href="plugins.html">Plugins</a><a href="bio.html" aria-current=page>About</a><a href="contact.html">Contact</a></nav>
 </header>
-
-<section class="section reveal">
-    <div class="section-head">
-        <span class="eyebrow">The Story</span>
-        <h2>Biography of Tzeke000</h2>
+<main id="main">
+<section class="wrap story">
+    <div class="story-pics">
+        <img src="img/zeke-1.webp" alt="Tzeke000 in a Spartan helmet with a red crest, a bar across his shoulders" width="900" height="1329" fetchpriority="high">
+        <img src="img/zeke-3.webp" alt="Tzeke000 in the helmet and a dark T-shirt, on a cloud background with the words Violet cloud at dusk" width="900" height="1350" loading="lazy">
+        <img src="img/zeke-2.webp" alt="A music project open on a curved screen in VR, with two virtual hands" width="900" height="900" loading="lazy">
     </div>
-
-    <div class="slideshow" data-slideshow>
-        <img class="slide active" src="biopic/pic1.jpeg" alt="Tzeke000 photo 1">
-        <img class="slide" src="biopic/pic2.jpeg" alt="Tzeke000 photo 2">
-        <img class="slide" src="biopic/pic3.JPG" alt="Tzeke000 photo 3">
-        <button class="slide-btn prev" type="button" aria-label="Previous photo">&#10094;</button>
-        <button class="slide-btn next" type="button" aria-label="Next photo">&#10095;</button>
-    </div>
-    <div class="slide-dots" data-slide-dots></div>
-
-    <div class="card" style="margin-top:30px">
-        <h3>Introduction</h3>
-        <p>Ezekiel, known professionally as Tzeke000, is a dynamic and innovative music artist who has captivated audiences with his unique blend of genres and powerful storytelling. Raised in the Charlotte, North Carolina area, Tzeke000's musical journey began at a young age, inspired by a diverse array of influences ranging from classic rock and contemporary pop to classical music.</p>
-
-        <h3>Early Life</h3>
-        <p>Tzeke000 was born and raised in the Charlotte area. From a young age, he was influenced by classical music and instruments like the piano and tuba.</p>
-
-        <h3>Musical Journey</h3>
-        <p>Tzeke000 began his musical career in 2016 and released his first song, &ldquo;Çrønexa,&rdquo; on SoundCloud in 2019. His first album, &ldquo;Dub Brain,&rdquo; arrived on all major streaming services in 2020.</p>
-
-        <h3>Influences</h3>
-        <p>Tzeke000 draws inspiration from artists such as Marshmello, Flume, San Holo, Au5 and deadmau5, and from genres including Future Bass, EDM and pop.</p>
-
-        <h3>Personal Touch</h3>
-        <p>Outside of music, Tzeke000 enjoys gaming, airsoft and working on his car. He believes that when the game is over, the king and the pawn go back into the same box.</p>
+    <div class="story-text">
+        <h1>Ezekiel is Tzeke000</h1>
+        <p class="big">He makes future bass, EDM and pop.</p>
+        <h2>Growing up</h2>
+        <p>He was born and raised in the Charlotte area in North Carolina, with classic rock, pop and classical music in his ears, and instruments like the piano and the tuba.</p>
+        <h2>The music</h2>
+        <p>He started making music in 2016. His first song, Çrønexa, went up on SoundCloud in 2019. His first album, Dub Brain, came to all the big streaming services in 2020. There are 42 releases now.</p>
+        <h2>Who he listens to</h2>
+        <p>Marshmello, Flume, San Holo, Au5 and deadmau5.</p>
+        <h2>Away from the studio</h2>
+        <p>Gaming, airsoft and working on his car. He believes that when the game is over, the king and the pawn go back into the same box.</p>
+        <a class="btn btn-play" href="discography.html">Hear the songs</a>
     </div>
 </section>
-
+</main>
 <footer class="site-footer">
-    <div class="footer-social">
-        <a href="https://open.spotify.com/artist/3OGoSdHCFrG0wLdROotkfY" target="_blank" rel="noopener">Spotify</a>
-        <a href="https://youtube.com/@tzeke000" target="_blank" rel="noopener">YouTube</a>
-        <a href="https://www.instagram.com/tzeke000/" target="_blank" rel="noopener">Instagram</a>
-        <a href="https://www.tiktok.com/@tzeke000" target="_blank" rel="noopener">TikTok</a>
-        <a href="https://on.soundcloud.com/QuRZXoaB4cUPxlv3PZ" target="_blank" rel="noopener">SoundCloud</a>
-        <a href="https://twitter.com/tzeke0001" target="_blank" rel="noopener">Twitter / X</a>
+    <div class="wrap">
+        <nav aria-label="All pages"><a href="index.html">Home</a><a href="listen.html">Listen</a><a href="social.html">Social</a><a href="epk.html">Press kit</a><a href="music.html">Music</a><a href="discography.html">Releases</a><a href="visuals.html">Visuals</a><a href="plugins.html">Plugins</a><a href="bio.html" aria-current=page>About</a><a href="contact.html">Contact</a></nav>
+        <nav aria-label="Tzeke000 elsewhere"><a href="https://www.instagram.com/tzeke000/" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@tzeke000" target="_blank" rel="noopener">TikTok</a><a href="https://twitter.com/tzeke0001" target="_blank" rel="noopener">X</a><a href="https://www.youtube.com/@tzeke000" target="_blank" rel="noopener">YouTube</a><a href="https://open.spotify.com/artist/3OGoSdHCFrG0wLdROotkfY" target="_blank" rel="noopener">Spotify</a><a href="https://on.soundcloud.com/QuRZXoaB4cUPxlv3PZ" target="_blank" rel="noopener">SoundCloud</a></nav>
+        <small>&copy; 2026 Tzeke000 Studios. All rights reserved.</small>
     </div>
-    <small>&copy; <span data-year>2026</span> Tzeke000 Studios — All Rights Reserved</small>
 </footer>
-
 <script src="main.js"></script>
-<script data-goatcounter="https://tzeke000.goatcounter.com/count"
-        async src="//gc.zgo.at/count.js"></script>
+<script data-goatcounter="https://tzeke000.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
