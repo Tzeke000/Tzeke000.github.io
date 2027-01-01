@@ -1,0 +1,6 @@
+{
+  "chainsaw":   { "version": "0.6.0", "page": "https://tzeke000.github.io/plugins.html" },
+  "glitchcore": { "version": "0.4.2", "page": "https://tzeke000.github.io/plugins.html" },
+  "meltdown":   { "version": "0.2.2", "page": "https://tzeke000.github.io/plugins.html" },
+  "sweep":      { "version": "0.2.2", "page": "https://tzeke000.github.io/plugins.html" }
+}

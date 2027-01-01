@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tzeke000 Studios — Visuals</title>
+    <meta name="description" content="3D music videos built around one song, cut to its beat.">
+    <meta name="theme-color" content="#07070d">
+    <link rel="icon" type="image/png" href="Tzeke000icon.png">
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+    <link rel="manifest" href="manifest.webmanifest">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Tzeke000 Studios">
+    <meta property="og:title" content="Tzeke000 — Visuals">
+    <meta property="og:description" content="3D music videos built around one song, cut to its beat.">
+    <meta property="og:url" content="https://tzeke000.github.io/visuals.html">
+    <meta property="og:image" content="https://tzeke000.github.io/og-banner.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tzeke000 — Visuals">
+    <meta name="twitter:description" content="3D music videos built around one song, cut to its beat.">
+    <meta name="twitter:image" content="https://tzeke000.github.io/og-banner.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+.vz-hero{display:grid;grid-template-columns:1fr minmax(0,340px);gap:56px;align-items:center}.vz-hero h1{font-size:clamp(2.3rem,5.4vw,4rem);margin:0 0 16px}.vz-hero p{color:#dcdce8;font-size:1.1rem;max-width:34em;margin:0 0 26px}
+.vz-reel{position:relative;border-radius:var(--radius);overflow:hidden;aspect-ratio:9/16;background:#000;border:1px solid var(--border)}.vz-reel video{width:100%;height:100%;object-fit:cover;display:block}.vz-reel .btn{position:absolute;right:12px;bottom:12px;min-height:44px;padding:8px 18px;background:rgba(7,7,13,.78)}
+.vz-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.vz-grid figure{margin:0}.vz-grid video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:12px;display:block;background:#000}.vz-grid figcaption{color:var(--muted);font-size:.92rem;line-height:1.45;padding:10px 2px}.vz-grid b{display:block;color:var(--text);font-size:1rem}
+.vz-two{display:grid;grid-template-columns:1.2fr 1fr;gap:44px}.vz-price{width:100%;border-collapse:collapse}.vz-price td{padding:12px 0;border-bottom:1px solid var(--border)}.vz-price td+td{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+.vz-cred{color:var(--muted);font-size:.8rem;line-height:1.6;margin-top:30px}@media(max-width:860px){.vz-hero,.vz-two{grid-template-columns:1fr;gap:30px}.vz-reel{max-width:360px}.vz-grid{grid-template-columns:1fr 1fr}}</style>
+</head>
+<body>
+
+<canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+<header class="site-header">
+    <a class="brand" href="index.html">
+        <img src="Tzeke000icon.png" alt="Tzeke000 logo" width="34" height="34" decoding="async">
+        Tzeke000
+    </a>
+        <button class="audio-toggle" data-audio-toggle data-audio-src="/audio/site-loop.mp3" type="button" aria-label="Play site music" aria-pressed="false">
+        <svg class="icon-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+        <svg class="icon-pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>
+    </button>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="bio.html">Biography</a></li>
+        <li><a href="music.html">Music</a></li>
+        <li><a href="discography.html">Discography</a></li>
+        <li><a href="visuals.html">Visuals</a></li>
+        <li><a href="plugins.html">Plugins</a></li>
+        <li><a href="social.html">Social</a></li>
+        <li><a href="epk.html">Press</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</header>
+
+<main><section class="section"><div class="vz-hero"><div><h1>Your song. <span class="gradient-text">Its own world.</span></h1><p>3D music videos built around one track. The cuts, lights and movement follow its beats, so the picture hits when the drop hits.</p><a class="btn btn-primary" href="#order">Order a video</a></div>
+<div class="vz-reel"><video id="reel" src="visuals/reel.mp4" poster="visuals/reel.jpg" autoplay muted loop playsinline></video><button class="btn" id="snd" type="button">Sound on</button></div></div></section>
+<section class="section"><div class="section-head"><h2>Made for real songs</h2><p>A few seconds of each, without sound. The reel above has the music.</p></div><div class="vz-grid"><figure><video src="visuals/phalanx.mp4" poster="visuals/phalanx.jpg" muted loop playsinline preload="none"></video><figcaption><b>Phalanx</b>A bronze helmet, 24 metres tall, sliced open by the beat.</figcaption></figure><figure><video src="visuals/omega.mp4" poster="visuals/omega.jpg" muted loop playsinline preload="none"></video><figcaption><b>Omega</b>A black hole inside a stone gate.</figcaption></figure><figure><video src="visuals/rose.mp4" poster="visuals/rose.jpg" muted loop playsinline preload="none"></video><figcaption><b>Glass rose</b>It breaks and grows back with the song.</figcaption></figure><figure><video src="visuals/police.mp4" poster="visuals/police.jpg" muted loop playsinline preload="none"></video><figcaption><b>The chase</b>A getaway through the city, tunnel and harbour.</figcaption></figure><figure><video src="visuals/yeah.mp4" poster="visuals/yeah.jpg" muted loop playsinline preload="none"></video><figcaption><b>Yeah!</b>The cover art as a hologram over the water.</figcaption></figure><figure><video src="visuals/bemyone.mp4" poster="visuals/bemyone.jpg" muted loop playsinline preload="none"></video><figcaption><b>Be My One</b>Lasers and fireworks over the rooftops.</figcaption></figure><figure><video src="visuals/odette.mp4" poster="visuals/odette.jpg" muted loop playsinline preload="none"></video><figcaption><b>Odette</b>An animated series with our own characters.</figcaption></figure><figure><video src="visuals/bluetooth.mp4" poster="visuals/bluetooth.jpg" muted loop playsinline preload="none"></video><figcaption><b>How Bluetooth works</b>Explainers with a cartoon host.</figcaption></figure></div></section>
+<section class="section" id="order"><div class="section-head"><h2>Order a video</h2></div><div class="card vz-two"><div><h3>How it goes</h3><p>Send your song and say what you see when you hear it. You get a picture first. If you like the look, we animate it to the beat, and one round of changes is included.</p><p>You need to own the song, or have the right to use it.</p><a class="btn btn-primary" href="contact.html">Send your song</a></div>
+<div><h3>Opening prices</h3><table class="vz-price"><tr><td>30 seconds</td><td>$30</td></tr><tr><td>1 minute</td><td>$50</td></tr><tr><td>Full song, about 3 minutes</td><td>$100</td></tr><tr><td>Longer</td><td>Ask</td></tr></table></div></div>
+<p class="vz-cred">Cars in the chase video (CC BY 4.0, modified): "realistic sports car" and "Ford Police Car" by Blend_GUY; "Dodge Charger Police NYPD" by David_Holiday; "Highway Patrol Cruiser" by jeandiz; "2001 Crown Victoria Police Interceptor Game Prop" by haoliu95; "Generic civil service vehicles pack" and "Generic passenger car pack" by comrade1280; "LCT 3000 '07" by DanielZhabotinsky; helicopter "EC 135" by GRIP420. Be My One (CC BY 4.0): "Hover car" by Igor.Friedman, "Cyberpunk skyscraper" by Artemis26, "Japanese neon sign set" by ydvisual. All on Sketchfab. Helmet: Cleveland Museum of Art 1926.54 (CC0). Stars: NASA's Scientific Visualization Studio, Deep Star Maps 2020.</p></section></main>
+<script>(function(){var r=document.getElementById("reel"),s=document.getElementById("snd"),v=document.querySelectorAll(".vz-grid video");if(matchMedia("(prefers-reduced-motion: reduce)").matches)r.pause();else{var o=new IntersectionObserver(function(e){e.forEach(function(x){x.isIntersecting?x.target.play().catch(function(){}):x.target.pause()})},{threshold:.35});v.forEach(function(x){o.observe(x)})}
+s.onclick=function(){r.muted=!r.muted;if(!r.muted){r.currentTime=0;r.play()}s.textContent=r.muted?"Sound on":"Sound off"}})();</script>
+<footer class="site-footer">
+    <div class="footer-social">
+        <a href="https://open.spotify.com/artist/3OGoSdHCFrG0wLdROotkfY" target="_blank" rel="noopener">Spotify</a>
+        <a href="https://youtube.com/@tzeke000" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://www.instagram.com/tzeke000/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.tiktok.com/@tzeke000" target="_blank" rel="noopener">TikTok</a>
+        <a href="https://on.soundcloud.com/QuRZXoaB4cUPxlv3PZ" target="_blank" rel="noopener">SoundCloud</a>
+        <a href="https://twitter.com/tzeke0001" target="_blank" rel="noopener">Twitter / X</a>
+    </div>
+    <small>&copy; <span data-year>2026</span> Tzeke000 Studios — All Rights Reserved</small>
+</footer>
+
+<script src="main.js"></script>
+<script data-goatcounter="https://tzeke000.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
