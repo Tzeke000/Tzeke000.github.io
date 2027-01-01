@@ -58,6 +58,7 @@ def coming_block():
     out = date.fromisoformat(a["date"]) if a["date"] else date(y + m // 12, m % 12 + 1, 1)
     gone = lambda d: date.fromordinal(d.toordinal() + 60)
     names = " and ".join(e(n) for n in s["names"]) + (" and one more single" if len(s["names"]) == 1 else "")
+    covers = "".join(f'<img class="art" src="{src}" alt="Cover of {e(n)}" width="1000" height="1000" loading="lazy">' for n, src in s.get("covers", {}).items())
     album = e(a["name"]) or "The album"
     when = long_date(out) if a["date"] else month.strftime("%B")
     windows = "".join(f"<i>{n + 1}</i>" for n in range(a["songs"]))
@@ -71,6 +72,7 @@ def coming_block():
         <div class="next-singles" data-until="{gone(day)}">
             <p class="when" data-until="{day}">{long_date(day)}</p>
             <p class="when" data-from="{day}" hidden>Out now</p>
+            {covers}
             <h3>{names or "Two new singles"}</h3>
             <p class="count" data-until="{day}"><span data-days="{day}">{day.year}</span></p>
             <div data-until="{day}">{tell}</div>

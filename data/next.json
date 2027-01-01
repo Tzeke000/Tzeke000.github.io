@@ -1,4 +1,4 @@
 {
-  "singles": {"date": "2027-01-16", "names": ["Gargoyle"]},
+  "singles": {"date": "2027-01-16", "names": ["Gargoyle"], "covers": {"Gargoyle": "img/cover-gargoyle.jpg"}},
   "album": {"month": "2027-02", "date": "", "name": "", "songs": 24}
 }

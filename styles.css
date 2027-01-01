@@ -99,17 +99,20 @@ body:not(.p-index,.p-404) main::before{content:"";position:absolute;z-index:-1;i
 @media(max-height:560px) and (min-aspect-ratio:1/1){.hero{--under:210px;height:max(340px,100svh)}.hero h1{font-size:4rem;margin-bottom:12px}.water{padding-block:12px 20px}.hero .btn{min-height:48px;padding:0 14px}}
 
 /* ---- coming next ---- */
-.next-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(12px,1.6vw,24px);margin-top:clamp(24px,3vw,44px)}
+.next-grid{display:grid;gap:clamp(12px,1.6vw,24px);margin-top:clamp(24px,3vw,44px)}
 .next-grid>div{position:relative;border-radius:4px;overflow:hidden;padding:clamp(24px,3vw,48px);min-height:clamp(320px,30vw,520px);display:flex;flex-direction:column;align-items:flex-start}
 .next-singles{background:linear-gradient(100deg,rgb(8 7 22/.95) 58%,rgb(8 7 22/.1) 82%),url(img/harbour-far.webp) 100% 70%/cover}
+/* the single's cover fills the left end of its panel, on a phone it sits on top */
+.next-grid>.next-singles:has(.art){--art:clamp(340px,38vw,600px);min-height:var(--art);padding-left:calc(var(--art) + clamp(24px,4vw,64px));justify-content:center;background:radial-gradient(circle at 42% 45%,#10240f,#08080f 70%)}
+.next .art{position:absolute;left:0;top:0;height:100%;width:var(--art);object-fit:cover}
 .next-album{background:linear-gradient(165deg,#15112e 30%,#3a1350)}
 .when{color:var(--cyan);font-size:clamp(2.3rem,5.2vw,5.6rem);white-space:nowrap}
 .next h3{font-size:clamp(1.25rem,1.9vw,1.9rem);margin-top:14px}
 .count{color:var(--text);font-weight:600;font-size:clamp(1.1rem,1.5vw,1.5rem);margin-top:6px;font-variant-numeric:tabular-nums}
 .next .btn{margin-top:20px}
-.windows{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(6px,.7vw,12px);width:100%;margin-top:auto;padding-top:36px}
+.windows{display:grid;grid-template-columns:repeat(24,1fr);gap:clamp(6px,.7vw,12px);width:100%;margin-top:auto;padding-top:36px}
 .windows i{aspect-ratio:3/4;background:rgb(8 7 22/.45);border-radius:2px;display:grid;place-items:center;font:700 clamp(.8rem,1vw,1.05rem)/1 Archivo,sans-serif;color:var(--hue);--hue:#b9a3ff;box-shadow:inset 0 0 0 1.5px var(--hue)}
-@media(max-width:760px){.next-grid{grid-template-columns:1fr}.next-grid>div{min-height:270px}.next-grid>.next-singles{min-height:350px;background:linear-gradient(rgb(8 7 22/.93) 55%,rgb(8 7 22/.1) 80%),url(img/harbour-far.webp) 62% 33%/190% auto}.windows{grid-template-columns:repeat(8,1fr)}.when{font-size:11vw}}
+@media(max-width:760px){.next-grid{grid-template-columns:1fr}.next-grid>div{min-height:270px}.next-grid>.next-singles{min-height:350px;background:linear-gradient(rgb(8 7 22/.93) 55%,rgb(8 7 22/.1) 80%),url(img/harbour-far.webp) 62% 33%/190% auto}.windows{grid-template-columns:repeat(8,1fr)}.when{font-size:11vw}.next-grid>.next-singles:has(.art){padding:0 24px 32px}.next .art{position:static;order:-1;width:calc(100% + 48px);max-width:none;height:auto;aspect-ratio:1;margin:0 -24px 24px}}
 
 /* ---- covers with 30 seconds of sound ---- */
 .cover{position:relative;display:block;width:100%;padding:0;aspect-ratio:1;border-radius:4px;overflow:hidden;background:var(--deep);transition:transform .15s var(--ease)}
