@@ -20,23 +20,23 @@ Tzeke000: music | Play Tzeke000 on Spotify, Apple Music, YouTube, Amazon Music a
         <div data-yt-slot="video"></div>
         <div class="yt-short" data-yt-slot="short"></div>
     </div>
-    <div data-yt-fallback><button class="embed" type="button" style="--pic:url(visuals/heart-poster.jpg)" data-embed="https://www.youtube.com/embed/videoseries?list=UU_KronLt3Lr6QXPFJktc8fQ">{{play}}<span>Load the newest videos</span></button></div>
+    <div data-yt-fallback><button class="embed" type="button" style="--pic:url(visuals/heart-poster.jpg)" data-embed="https://www.youtube.com/embed/videoseries?list=UU_KronLt3Lr6QXPFJktc8fQ">{{play}}<span>Watch the newest videos</span></button></div>
 </section>
 
 <section class="wrap players">
     <h2>Play it here</h2>
     <div class="players-grid">
         <!-- Newest releases from data/spotify.json; the artist player stands in until that file exists -->
-        <div data-spotify-list><button class="embed" type="button" style="--h:380px;--pic:url({{new_cover}})" data-embed="https://open.spotify.com/embed/artist/3OGoSdHCFrG0wLdROotkfY">{{play}}<span>Load the Spotify player</span></button></div>
-        <button class="embed" type="button" style="--h:380px;--pic:url({{old_cover}})" data-embed="https://embed.music.apple.com/us/artist/tzeke000/1496483739">{{play}}<span>Load the Apple Music player</span></button>
+        <div data-spotify-list><button class="embed" type="button" style="--h:380px;--pic:url({{new_cover}})" data-embed="https://open.spotify.com/embed/artist/3OGoSdHCFrG0wLdROotkfY">{{play}}<span>Open the Spotify player</span></button></div>
+        <button class="embed" type="button" style="--h:380px;--pic:url({{old_cover}})" data-embed="https://embed.music.apple.com/us/artist/tzeke000/1496483739">{{play}}<span>Open the Apple Music player</span></button>
     </div>
 </section>
 
 <section class="wrap">
     <h2>Earlier videos</h2>
     <div class="earlier">
-        <figure><video controls preload="none" poster="visuals/heart-poster.jpg" src="heart.mp4"></video><figcaption>Heart</figcaption></figure>
-        <figure><video controls preload="none" poster="visuals/chasing-poster.jpg" src="chasing%20you%20video.mp4"></video><figcaption>Chasing You</figcaption></figure>
-        <figure><video controls preload="none" poster="visuals/ourlove-poster.jpg" src="our%20love%20yuno%20edit.mp4"></video><figcaption>Our Love</figcaption></figure>
+        <figure><button class="embed" type="button" style="--pic:url(visuals/heart-poster.jpg)" data-video="heart.mp4" aria-label="Play the video of Heart">{{play}}</button><figcaption>Heart</figcaption></figure>
+        <figure><button class="embed" type="button" style="--pic:url(visuals/chasing-poster.jpg)" data-video="chasing%20you%20video.mp4" aria-label="Play the video of Chasing You">{{play}}</button><figcaption>Chasing You</figcaption></figure>
+        <figure><button class="embed" type="button" style="--pic:url(visuals/ourlove-poster.jpg)" data-video="our%20love%20yuno%20edit.mp4" aria-label="Play the video of Our Love">{{play}}</button><figcaption>Our Love</figcaption></figure>
     </div>
 </section>

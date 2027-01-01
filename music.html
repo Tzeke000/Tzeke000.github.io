@@ -35,7 +35,7 @@
     <div class="now-text">
         <h1>Sands</h1>
         <p>The video is playing. Tap it for sound, or open his music where you listen.</p>
-        <div class="platforms" data-listen-platforms><a href="https://open.spotify.com/artist/3OGoSdHCFrG0wLdROotkfY" target="_blank" rel="noopener" data-platform="spotify">Spotify</a><a href="https://music.apple.com/us/artist/tzeke000/1496483739" target="_blank" rel="noopener" data-platform="apple">Apple Music</a><a href="https://www.youtube.com/@tzeke000" target="_blank" rel="noopener" data-platform="youtube">YouTube</a><a href="https://music.youtube.com/channel/UC_KronLt3Lr6QXPFJktc8fQ" target="_blank" rel="noopener" data-platform="youtube-music">YouTube Music</a><a href="https://www.amazon.com/music/player/artists/B0847TNFV1/tzeke000" target="_blank" rel="noopener" data-platform="amazon">Amazon Music</a><a href="https://on.soundcloud.com/QuRZXoaB4cUPxlv3PZ" target="_blank" rel="noopener" data-platform="soundcloud">SoundCloud</a></div>
+        <div class="platforms" data-listen-platforms><a href="https://open.spotify.com/artist/3OGoSdHCFrG0wLdROotkfY" target="_blank" rel="noopener" data-platform="spotify"><img src="icons/spotify.svg" alt="" width="22" height="22">Spotify</a><a href="https://music.apple.com/us/artist/tzeke000/1496483739" target="_blank" rel="noopener" data-platform="apple"><img src="icons/applemusic.svg" alt="" width="22" height="22">Apple Music</a><a href="https://www.youtube.com/@tzeke000" target="_blank" rel="noopener" data-platform="youtube"><img src="icons/youtube.svg" alt="" width="22" height="22">YouTube</a><a href="https://music.youtube.com/channel/UC_KronLt3Lr6QXPFJktc8fQ" target="_blank" rel="noopener" data-platform="youtube-music"><img src="icons/youtubemusic.svg" alt="" width="22" height="22">YouTube Music</a><a href="https://www.amazon.com/music/player/artists/B0847TNFV1/tzeke000" target="_blank" rel="noopener" data-platform="amazon"><img src="icons/amazonmusic.svg" alt="" width="22" height="22">Amazon Music</a><a href="https://on.soundcloud.com/QuRZXoaB4cUPxlv3PZ" target="_blank" rel="noopener" data-platform="soundcloud"><img src="icons/soundcloud.svg" alt="" width="22" height="22">SoundCloud</a></div>
     </div>
 </section>
 
@@ -48,6 +48,7 @@
             <p class="when" data-from="2027-01-16" hidden>Out now</p>
             <h3>Two new singles</h3>
             <p class="count" data-until="2027-01-16"><span data-days="2027-01-16">2027</span></p>
+            <div data-until="2027-01-16"><a class="btn" href="index.html#signup">Email me when it is out</a></div>
             <div data-from="2027-01-16" hidden><a class="btn" href="https://open.spotify.com/artist/3OGoSdHCFrG0wLdROotkfY" target="_blank" rel="noopener">Play on Spotify</a></div>
         </div>
         <div class="next-album">
@@ -56,8 +57,9 @@
             <h3>The album, 24 songs</h3>
             <p class="count" data-until="2027-02-01">2027</p>
             <p class="count" data-from="2027-02-01" data-until="2027-03-01" hidden>This month</p>
+            <div data-until="2027-03-01"><a class="btn" href="index.html#signup">Email me when it is out</a></div>
             <div data-from="2027-03-01" hidden><a class="btn" href="https://open.spotify.com/artist/3OGoSdHCFrG0wLdROotkfY" target="_blank" rel="noopener">Play on Spotify</a></div>
-            <div class="windows" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="windows" aria-hidden="true"><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i><i>10</i><i>11</i><i>12</i><i>13</i><i>14</i><i>15</i><i>16</i><i>17</i><i>18</i><i>19</i><i>20</i><i>21</i><i>22</i><i>23</i><i>24</i></div>
         </div>
     </div>
 </section>
@@ -69,31 +71,32 @@
         <div data-yt-slot="video"></div>
         <div class="yt-short" data-yt-slot="short"></div>
     </div>
-    <div data-yt-fallback><button class="embed" type="button" style="--pic:url(visuals/heart-poster.jpg)" data-embed="https://www.youtube.com/embed/videoseries?list=UU_KronLt3Lr6QXPFJktc8fQ"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M7 4v16l13-8z"/><path class="i-stop" d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg><span>Load the newest videos</span></button></div>
+    <div data-yt-fallback><button class="embed" type="button" style="--pic:url(visuals/heart-poster.jpg)" data-embed="https://www.youtube.com/embed/videoseries?list=UU_KronLt3Lr6QXPFJktc8fQ"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M7 4v16l13-8z"/><path class="i-stop" d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg><span>Watch the newest videos</span></button></div>
 </section>
 
 <section class="wrap players">
     <h2>Play it here</h2>
     <div class="players-grid">
         <!-- Newest releases from data/spotify.json; the artist player stands in until that file exists -->
-        <div data-spotify-list><button class="embed" type="button" style="--h:380px;--pic:url(https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fa/bf/2c/fabf2c57-de54-9980-bbcd-4f38c5c0fbaa/artwork.jpg/600x600bb.webp)" data-embed="https://open.spotify.com/embed/artist/3OGoSdHCFrG0wLdROotkfY"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M7 4v16l13-8z"/><path class="i-stop" d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg><span>Load the Spotify player</span></button></div>
-        <button class="embed" type="button" style="--h:380px;--pic:url(https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/10/b0/c9/10b0c956-c984-2234-f48f-91504687a38d/artwork.jpg/600x600bb.webp)" data-embed="https://embed.music.apple.com/us/artist/tzeke000/1496483739"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M7 4v16l13-8z"/><path class="i-stop" d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg><span>Load the Apple Music player</span></button>
+        <div data-spotify-list><button class="embed" type="button" style="--h:380px;--pic:url(https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fa/bf/2c/fabf2c57-de54-9980-bbcd-4f38c5c0fbaa/artwork.jpg/600x600bb.webp)" data-embed="https://open.spotify.com/embed/artist/3OGoSdHCFrG0wLdROotkfY"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M7 4v16l13-8z"/><path class="i-stop" d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg><span>Open the Spotify player</span></button></div>
+        <button class="embed" type="button" style="--h:380px;--pic:url(https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/10/b0/c9/10b0c956-c984-2234-f48f-91504687a38d/artwork.jpg/600x600bb.webp)" data-embed="https://embed.music.apple.com/us/artist/tzeke000/1496483739"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M7 4v16l13-8z"/><path class="i-stop" d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg><span>Open the Apple Music player</span></button>
     </div>
 </section>
 
 <section class="wrap">
     <h2>Earlier videos</h2>
     <div class="earlier">
-        <figure><video controls preload="none" poster="visuals/heart-poster.jpg" src="heart.mp4"></video><figcaption>Heart</figcaption></figure>
-        <figure><video controls preload="none" poster="visuals/chasing-poster.jpg" src="chasing%20you%20video.mp4"></video><figcaption>Chasing You</figcaption></figure>
-        <figure><video controls preload="none" poster="visuals/ourlove-poster.jpg" src="our%20love%20yuno%20edit.mp4"></video><figcaption>Our Love</figcaption></figure>
+        <figure><button class="embed" type="button" style="--pic:url(visuals/heart-poster.jpg)" data-video="heart.mp4" aria-label="Play the video of Heart"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M7 4v16l13-8z"/><path class="i-stop" d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></button><figcaption>Heart</figcaption></figure>
+        <figure><button class="embed" type="button" style="--pic:url(visuals/chasing-poster.jpg)" data-video="chasing%20you%20video.mp4" aria-label="Play the video of Chasing You"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M7 4v16l13-8z"/><path class="i-stop" d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></button><figcaption>Chasing You</figcaption></figure>
+        <figure><button class="embed" type="button" style="--pic:url(visuals/ourlove-poster.jpg)" data-video="our%20love%20yuno%20edit.mp4" aria-label="Play the video of Our Love"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M7 4v16l13-8z"/><path class="i-stop" d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></button><figcaption>Our Love</figcaption></figure>
     </div>
 </section>
 </main>
 <footer class="site-footer">
     <div class="wrap">
-        <nav aria-label="All pages"><a href="index.html">Home</a><a href="listen.html">Listen</a><a href="social.html">Social</a><a href="epk.html">Press kit</a><a href="music.html" aria-current=page>Music</a><a href="discography.html">Releases</a><a href="visuals.html">Visuals</a><a href="plugins.html">Plugins</a><a href="bio.html">About</a><a href="contact.html">Contact</a></nav>
-        <nav aria-label="Tzeke000 elsewhere"><a href="https://www.instagram.com/tzeke000/" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@tzeke000" target="_blank" rel="noopener">TikTok</a><a href="https://twitter.com/tzeke0001" target="_blank" rel="noopener">X</a><a href="https://www.youtube.com/@tzeke000" target="_blank" rel="noopener">YouTube</a><a href="https://open.spotify.com/artist/3OGoSdHCFrG0wLdROotkfY" target="_blank" rel="noopener">Spotify</a><a href="https://on.soundcloud.com/QuRZXoaB4cUPxlv3PZ" target="_blank" rel="noopener">SoundCloud</a></nav>
+        <img src="img/logo.webp" alt="" width="63" height="132" loading="lazy">
+        <nav aria-label="All pages"><h2>Pages</h2><a href="index.html">Home</a><a href="listen.html">Listen</a><a href="social.html">Social</a><a href="epk.html">Press kit</a><a href="music.html" aria-current=page>Music</a><a href="discography.html">Releases</a><a href="visuals.html">Visuals</a><a href="plugins.html">Plugins</a><a href="bio.html">About</a><a href="contact.html">Contact</a></nav>
+        <nav aria-label="Tzeke000 elsewhere"><h2>Follow</h2><a href="https://www.instagram.com/tzeke000/" target="_blank" rel="noopener"><img src="icons/instagram.svg" alt="" width="22" height="22">Instagram</a><a href="https://www.tiktok.com/@tzeke000" target="_blank" rel="noopener"><img src="icons/tiktok.svg" alt="" width="22" height="22">TikTok</a><a href="https://twitter.com/tzeke0001" target="_blank" rel="noopener"><img src="icons/x.svg" alt="" width="22" height="22">X</a><a href="https://www.youtube.com/@tzeke000" target="_blank" rel="noopener"><img src="icons/youtube.svg" alt="" width="22" height="22">YouTube</a><a href="https://open.spotify.com/artist/3OGoSdHCFrG0wLdROotkfY" target="_blank" rel="noopener"><img src="icons/spotify.svg" alt="" width="22" height="22">Spotify</a><a href="https://on.soundcloud.com/QuRZXoaB4cUPxlv3PZ" target="_blank" rel="noopener"><img src="icons/soundcloud.svg" alt="" width="22" height="22">SoundCloud</a></nav>
         <small>&copy; 2026 Tzeke000 Studios. All rights reserved.</small>
     </div>
 </footer>

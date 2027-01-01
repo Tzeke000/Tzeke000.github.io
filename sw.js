@@ -19,6 +19,8 @@ const PRECACHE = [
   "/img/logo.webp",
   "/img/harbour-wide.webp",
   "/img/harbour-tall.webp",
+  "/img/harbour-sky.webp",
+  "/img/harbour-shore.webp",
   "/icons/icon-192.png",
   "/icons/icon-512.png",
   "/manifest.webmanifest"

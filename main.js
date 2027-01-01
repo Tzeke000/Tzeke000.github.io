@@ -91,15 +91,24 @@
     f.className = "embed";
     f.style.cssText = b.style.cssText;
     f.src = b.dataset.embed;
-    f.title = b.textContent.trim().replace(/^Load /, "");
+    f.title = b.textContent.trim().replace(/^(Open|Watch) /, "");
     f.allow = "autoplay; encrypted-media; fullscreen; picture-in-picture";
     f.referrerPolicy = "strict-origin-when-cross-origin";
     b.replaceWith(f);
     f.focus();
   }
+  function openVideo(b) {
+    var v = document.createElement("video");
+    v.className = "embed";
+    v.src = b.dataset.video;
+    v.controls = v.playsInline = true;
+    b.replaceWith(v);
+    v.play().catch(function () {});
+    v.focus();
+  }
   document.addEventListener("click", function (e) {
-    var b = e.target.closest("button[data-embed]");
-    if (b) open(b);
+    var b = e.target.closest("button.embed");
+    if (b) (b.dataset.video ? openVideo : open)(b);
   });
   function embed(text, src, height, picture) {
     var b = document.createElement("button");
@@ -138,7 +147,7 @@
   if (sp) feed("spotify", function (data) {
     var list = (data.releases || []).filter(function (r) { return r.id; });
     if (list.length) sp.replaceChildren.apply(sp, list.map(function (r) {
-      return embed("Load " + r.name + " on Spotify", "https://open.spotify.com/embed/album/" + encodeURIComponent(r.id), "152px");
+      return embed("Open " + r.name + " on Spotify", "https://open.spotify.com/embed/album/" + encodeURIComponent(r.id), "152px");
     }));
   });
 

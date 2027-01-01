@@ -60,7 +60,8 @@ def coming_block():
     names = " and ".join(e(n) for n in s["names"])
     album = e(a["name"]) or "The album"
     when = long_date(out) if a["date"] else month.strftime("%B")
-    windows = "".join("<i></i>" for _ in range(a["songs"]))
+    windows = "".join(f"<i>{n + 1}</i>" for n in range(a["songs"]))
+    tell = '<a class="btn" href="index.html#signup">Email me when it is out</a>'
     listen = f'<a class="btn" href="{SPOTIFY}" {OUT}>Play on Spotify</a>'
     return {
         "coming": f'''<section class="next wrap" id="next" data-until="{gone(out)}">
@@ -72,6 +73,7 @@ def coming_block():
             <p class="when" data-from="{day}" hidden>Out now</p>
             <h3>{names or "Two new singles"}</h3>
             <p class="count" data-until="{day}"><span data-days="{day}">{day.year}</span></p>
+            <div data-until="{day}">{tell}</div>
             <div data-from="{day}" hidden>{listen}</div>
         </div>
         <div class="next-album">
@@ -80,6 +82,7 @@ def coming_block():
             <h3>{album}, {a["songs"]} songs</h3>
             <p class="count" data-until="{month}">{month.year}</p>
             <p class="count" data-from="{month}" data-until="{out}" hidden>This month</p>
+            <div data-until="{out}">{tell}</div>
             <div data-from="{out}" hidden>{listen}</div>
             <div class="windows" aria-hidden="true">{windows}</div>
         </div>
@@ -105,13 +108,15 @@ def plugin_media(k):
     return f'<div class="soon soon-{k}"><i></i><span>New look coming</span></div>'
 
 
-def years():
-    """Singles grouped by year, newest first; songs without a date last."""
-    singles = [r for r in releases if r["type"] == "Single"]
-    out = ""
-    for y in sorted({r["date"][:4] for r in singles}, reverse=True):
-        out += f'<div class="year-row"><h3 class="year">{y or "Early"}</h3><div class="tiles">' + "".join(tile(r) for r in singles if r["date"][:4] == y) + "</div></div>\n"
-    return out
+def singles(old):
+    """Singles up to 2020 share a handful of covers, so they get a compact list instead of big tiles."""
+    return "".join(tile(r, 120 if old else 400) for r in releases if r["type"] == "Single" and (r["date"][:4] <= "2020") == old)
+
+
+def icon(name):
+    """The logo of a service, if icons/ has one (from simpleicons.org)."""
+    f = "icons/" + name.lower().replace(" ", "") + ".svg"
+    return f'<img src="{f}" alt="" width="22" height="22">' if os.path.exists(f) else ""
 
 
 parts = {
@@ -120,9 +125,9 @@ parts = {
     "old_cover": e(releases[1]["cover"].format(s=600)), "one_more": next(e(r["cover"].format(s=600)) for r in releases if r["name"] == "One more"),
     "play": ICON, "spotify": SPOTIFY, "youtube": YOUTUBE, "out": OUT,
     "recent": "".join(tile(r, 600) for r in releases[1:6]), "count": str(len(releases)),
-    "albums": "".join(tile(r, 600) for r in releases if r["type"] != "Single"), "years": years(),
-    "platforms": '<div class="platforms" data-listen-platforms>' + "".join(f'<a href="{u}" {OUT} data-platform="{k}">{n}</a>' for k, n, u in PLATFORMS) + "</div>",
-    "follow": '<div class="platforms">' + "".join(f'<a href="{u}" {OUT}>{n}</a>' for n, u in FOLLOW) + "</div>",
+    "albums": "".join(tile(r, 600) for r in releases if r["type"] != "Single"), "singles": singles(False), "old_singles": singles(True),
+    "platforms": '<div class="platforms" data-listen-platforms>' + "".join(f'<a href="{u}" {OUT} data-platform="{k}">{icon(n)}{n}</a>' for k, n, u in PLATFORMS) + "</div>",
+    "follow": '<div class="platforms">' + "".join(f'<a href="{u}" {OUT}>{icon(n)}{n}</a>' for n, u in FOLLOW) + "</div>",
     **coming_block(), **{f"media_{k}": plugin_media(k) for k in PLUGINS},
 }
 
@@ -167,8 +172,9 @@ def page(name, src):
 </main>
 <footer class="site-footer">
     <div class="wrap">
-        <nav aria-label="All pages">{"".join(link(k, n) for k, n in MORE + MENU)}</nav>
-        <nav aria-label="Tzeke000 elsewhere">{"".join(f'<a href="{u}" {OUT}>{n}</a>' for n, u in FOLLOW)}</nav>
+        <img src="img/logo.webp" alt="" width="63" height="132" loading="lazy">
+        <nav aria-label="All pages"><h2>Pages</h2>{"".join(link(k, n) for k, n in MORE + MENU)}</nav>
+        <nav aria-label="Tzeke000 elsewhere"><h2>Follow</h2>{"".join(f'<a href="{u}" {OUT}>{icon(n)}{n}</a>' for n, u in FOLLOW)}</nav>
         <small>&copy; {date.today().year} Tzeke000 Studios. All rights reserved.</small>
     </div>
 </footer>

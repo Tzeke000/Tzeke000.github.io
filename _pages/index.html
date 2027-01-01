@@ -26,7 +26,7 @@ Tzeke000: future bass, EDM and pop | The home of Tzeke000. Play the newest song,
 
 <section class="recent wrap">
     <h2>Recent songs</h2>
-    <p>Tap a cover to hear 30 seconds.</p>
+    <p>Press play on a cover to hear 30 seconds.</p>
     <div class="mosaic">{{recent}}</div>
     <a class="more" href="discography.html">All {{count}} releases</a>
 </section>
@@ -37,13 +37,13 @@ Tzeke000: future bass, EDM and pop | The home of Tzeke000. Play the newest song,
         <p>3D films cut to the beat of one track.</p>
     </div>
     <div class="strip" tabindex="0" role="group" aria-label="Film clips">
-        <video data-play src="visuals/phalanx.mp4" poster="visuals/phalanx.jpg" muted loop playsinline preload="none" aria-label="Phalanx, a bronze helmet sliced open by the beat"></video>
-        <video data-play src="visuals/omega.mp4" poster="visuals/omega.jpg" muted loop playsinline preload="none" aria-label="Omega, a black hole inside a stone gate"></video>
-        <video data-play src="visuals/police.mp4" poster="visuals/police.jpg" muted loop playsinline preload="none" aria-label="The chase, a getaway through the city"></video>
-        <video data-play src="visuals/rose.mp4" poster="visuals/rose.jpg" muted loop playsinline preload="none" aria-label="Glass rose, it breaks and grows back"></video>
-        <video data-play src="visuals/yeah.mp4" poster="visuals/yeah.jpg" muted loop playsinline preload="none" aria-label="Yeah!, the cover art as a hologram over the water"></video>
+        <figure><video data-play src="visuals/phalanx.mp4" poster="visuals/phalanx.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><figcaption><b>Phalanx</b>A bronze helmet sliced open by the beat</figcaption></figure>
+        <figure><video data-play src="visuals/omega.mp4" poster="visuals/omega.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><figcaption><b>Omega</b>A black hole inside a stone gate</figcaption></figure>
+        <figure><video data-play src="visuals/police.mp4" poster="visuals/police.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><figcaption><b>The chase</b>A getaway through the city</figcaption></figure>
+        <figure><video data-play src="visuals/rose.mp4" poster="visuals/rose.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><figcaption><b>Glass rose</b>It breaks and grows back</figcaption></figure>
+        <figure><video data-play src="visuals/yeah.mp4" poster="visuals/yeah.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><figcaption><b>Yeah!</b>The cover art as a hologram over the water</figcaption></figure>
     </div>
-    <div class="wrap"><a class="more" href="visuals.html">See the films, or order one for your song</a></div>
+    <div class="wrap row"><a class="btn" href="visuals.html">See all the films</a> <a class="btn" href="visuals.html#order">Order one for your song</a></div>
 </section>
 
 <section class="tools">
@@ -51,7 +51,7 @@ Tzeke000: future bass, EDM and pop | The home of Tzeke000. Play the newest song,
     <div class="tools-text">
         <h2>Plugins for producers</h2>
         <p>Chainsaw, Glitchcore, Meltdown and Sweep. Four audio effects for Ableton Live, FL Studio and other VST3 hosts. Coming soon.</p>
-        <a class="more" href="plugins.html">What each one does</a>
+        <a class="btn" href="plugins.html">What each one does</a>
     </div>
 </section>
 
@@ -64,9 +64,9 @@ Tzeke000: future bass, EDM and pop | The home of Tzeke000. Play the newest song,
     </div>
 </section>
 
-<section class="signup wrap">
-    <h2>Hear it first</h2>
-    <p>New songs and show dates by email. No shows are booked right now.</p>
+<section class="signup wrap" id="signup">
+    <div><h2>Hear it first</h2>
+    <p>New songs, plugins and show dates by email. No shows are booked right now.</p></div>
     <form id="newsletter-form" novalidate>
         <label for="newsletter-email">Your email</label>
         <div><input type="email" id="newsletter-email" autocomplete="email" required aria-describedby="newsletter-msg"><button type="submit" class="btn btn-play">Sign up</button></div>
